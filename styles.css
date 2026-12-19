@@ -703,10 +703,11 @@ img, svg { display: block; }
   .pick-visual { width: auto; border-right: 0; border-bottom: 1px solid var(--line); }
   .pick-body { width: auto; }
   .card-grid { grid-template-columns: minmax(0, 1fr); gap: 16px; }
-  .tabs { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 4px; margin-inline: -18px; padding-inline: 18px; scrollbar-width: none; }
+  .tabs { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 4px; margin-inline: -18px; padding-inline: 18px; scrollbar-width: none; min-width: 0; max-width: calc(100% + 36px); }
   .tabs::-webkit-scrollbar { display: none; }
   .explore-bar { align-items: stretch; flex-direction: column; }
-  .explore-tools { justify-content: space-between; }
+  .explore-tools { justify-content: space-between; min-width: 0; }
+  .explore-tools .sort-label { margin-left: auto; }
   .channel-side { grid-template-columns: minmax(0, 1fr); }
   .footer-top { grid-template-columns: minmax(0, 1fr); gap: 28px; }
 }
