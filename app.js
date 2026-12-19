@@ -421,7 +421,10 @@
     }
     if (open) {
       if (els.mobileMenu) els.mobileMenu.hidden = true;
-      if (els.menuToggle) els.menuToggle.setAttribute('aria-expanded', 'false');
+      if (els.menuToggle) {
+        els.menuToggle.setAttribute('aria-expanded', 'false');
+        els.menuToggle.setAttribute('aria-label', '메뉴 열기');
+      }
       if (els.searchInput) els.searchInput.focus();
     } else {
       state.searchScrolled = false;
