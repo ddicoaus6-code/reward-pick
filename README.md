@@ -17,7 +17,7 @@
 | `data.json` | **매일 갱신하는 공고 데이터** (아래 스키마) |
 | `assets/logo.svg` · `assets/logo-white.svg` | REWARDPICK CI 가로 락업 (라이트 / 리버스) |
 | `assets/ci-preview.html` | CI 단독 프리뷰 보드 — 심볼, 파비콘 사이즈, 컬러, 타이포그래피 |
-| `assets/img/*.jpg` | 에디토리얼 무드 컷 5장 (히어로 · 설문 · 카피 · 영상 · 저널, 모두 흑백) |
+| `assets/img/*.jpg` | 공모전 에디토리얼 흑백 비주얼 — 카테고리 기본 썸네일(`edit-survey.jpg`·`edit-copy.jpg`·`edit-video.jpg`), 공고별 픽 썸네일(`pick-*.jpg`), 히어로(`hero-edit.jpg`), OG 대표 커버(`og-cover.jpg` 1200×630), 저널(`journal.jpg`) |
 | `favicon.svg` | 별을 품은 R 모노그램 파비콘 |
 | `.nojekyll` | GitHub Pages Jekyll 처리 생략 |
 
@@ -59,6 +59,7 @@
       "host": "전남광주통합특별시 서구 · 양동백년시장",
       "link": "https://moaform.com/q/7dfcsK",
       "linkLabel": "접수 폼 열기",
+      "image": "assets/img/pick-yangdong-slogan.jpg",
       "note": "온라인 폼으로 접수하고, 폼에 들어가면 봇 확인이 1분쯤 걸려요. 발표는 12/24예요.",
       "tags": ["슬로건", "온누리상품권", "무로그인"]
     }
@@ -72,6 +73,7 @@
 - `reward` — 보상 요약. `rewardValue` — 대표 1인 상금(원, 숫자). 없으면 `null` (최대 상금 계산에 사용)
 - `link` — 접수처·공고 URL (실제 확인된 URL만! 추측 금지)
 - `linkLabel` — 버튼 문구 (예: `접수 폼 열기`, `공고 보기`)
+- `image` — *(선택)* 에디터 픽 카드 썸네일 경로 (예: `assets/img/pick-yangdong-slogan.jpg`, 895×1120 흑백). 없으면 카테고리 기본 썸네일(`edit-survey.jpg`·`edit-copy.jpg`·`edit-video.jpg`)이 자동으로 쓰입니다.
 - `note` — 한 줄 참고사항, `tags` — 검색에 잡히는 키워드(리스트 행에 최대 4개, `/`로 구분한 텍스트로 표시)
 
 ### 갱신 방법 (데일리 서치 실행 시)

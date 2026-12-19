@@ -15,6 +15,7 @@
       "host": "대한어머니회중앙회",
       "link": "https://forms.gle/qfMacQre4qAkziS49",
       "linkLabel": "설문 폼 열기",
+      "image": "assets/img/pick-egg-survey.jpg",
       "note": "로그인 없이 구글폼 여섯 페이지, 32문항만 답하면 돼요. 선착순 800명이 차면 바로 닫혀요.",
       "tags": ["기프티콘", "무로그인", "오늘 마감"]
     },
@@ -60,6 +61,7 @@
       "host": "전남광주통합특별시 서구 · 양동백년시장",
       "link": "https://moaform.com/q/7dfcsK",
       "linkLabel": "접수 폼 열기",
+      "image": "assets/img/pick-yangdong-slogan.jpg",
       "note": "온라인 폼으로 접수하고, 폼에 들어가면 봇 확인이 1분쯤 걸려요. 발표는 12/24예요.",
       "tags": ["슬로건", "온누리상품권", "무로그인"]
     },
@@ -75,6 +77,7 @@
       "host": "세종사이버대학교",
       "link": "https://edu.sjcu.ac.kr/youtuber/index.do",
       "linkLabel": "공고·접수 페이지",
+      "image": "assets/img/pick-sjcu-ai-shortform.jpg",
       "note": "세종사이버대 유튜버학과가 여는 AI 숏폼 영상 부문이에요. AI를 활용해 만든 영상이면 돼요.",
       "tags": ["AI영상", "숏폼"]
     },

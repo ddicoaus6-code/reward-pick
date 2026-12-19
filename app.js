@@ -216,7 +216,8 @@
     const cat = CAT[it.category] || {};
     const linkLabel = it.linkLabel || '참여하러 가기';
     const href = esc(safeHref(it.link));
-    const img = CAT_IMG[it.category] || CAT_IMG.survey;
+    // 공고별 지정 썸네일(item.image) 우선, 없으면 카테고리 기본 공모전 썸네일
+    const img = esc(it.image || CAT_IMG[it.category] || CAT_IMG.survey);
     const sub = [it.duration, it.target, it.host].filter(Boolean).join(' · ');
 
     const el = document.createElement('article');
