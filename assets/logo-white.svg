@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 276 64" width="276" height="64" role="img" aria-label="REWARDPICK 리워드픽">
+  <title>REWARDPICK · 리워드픽 (Reversed)</title>
+  <rect x="0" y="12" width="40" height="40" fill="#FFFFFF"/>
+  <g fill="#0A0A0A" transform="translate(0 12) scale(0.833333)">
+    <rect x="12" y="8.5" width="4.6" height="31"/>
+    <path d="M16.6 8.5 H26.1 A8.75 8.75 0 0 1 26.1 26 H16.6 V21.4 H25.7 A3.85 3.85 0 0 0 25.7 13.6 H16.6 Z"/>
+    <path d="M23.1 13.9 L24.05 16.55 L26.7 17.5 L24.05 18.45 L23.1 21.1 L22.15 18.45 L19.5 17.5 L22.15 16.55 Z"/>
+    <path d="M22.8 25.6 H27.9 L35.7 39.5 H30.4 Z"/>
+  </g>
+  <text x="52" y="34" fill="#FFFFFF" font-family="'Helvetica Neue', Helvetica, Arial, 'Pretendard Variable', Pretendard, sans-serif" font-size="20" font-weight="700" letter-spacing="4.2" textLength="204" lengthAdjust="spacing">REWARDPICK</text>
+  <text x="53" y="50" fill="#9A9A96" font-family="'Helvetica Neue', Helvetica, Arial, 'Pretendard Variable', Pretendard, sans-serif" font-size="9.5" font-weight="500" letter-spacing="3.6" textLength="62" lengthAdjust="spacingAndGlyphs">리워드픽</text>
+</svg>
