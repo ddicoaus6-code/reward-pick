@@ -110,6 +110,8 @@ button { font-family: inherit; }
 }
 .icon-btn:hover { opacity: .55; }
 .menu-btn { display: none; }
+.menu-btn[aria-expanded="true"] svg { display: none; }
+.menu-btn[aria-expanded="true"]::after { content: "✕"; font-size: 18px; line-height: 1; font-weight: 400; }
 
 .search-panel { border-top: 1px solid var(--line); background: #fff; }
 .search-panel-inner { display: flex; align-items: center; gap: 14px; padding: 14px 0 16px; }
