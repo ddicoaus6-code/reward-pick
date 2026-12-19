@@ -180,7 +180,7 @@
     if (!it) { el.hidden = true; el.innerHTML = ''; return; }
     const dd = ddayOf(diffOf(it));
     const cat = CAT[it.category] || {};
-    const linkLabel = it.linkLabel || '지금 참여하기';
+    const linkLabel = it.linkLabel || '참여하러 가기';
     const meta = [];
     if (it.duration) meta.push('<div><dt>소요</dt><dd>' + esc(it.duration) + '</dd></div>');
     if (it.target) meta.push('<div><dt>대상</dt><dd>' + esc(it.target) + '</dd></div>');
@@ -214,7 +214,7 @@
   function makePickCard(it) {
     const dd = ddayOf(diffOf(it));
     const cat = CAT[it.category] || {};
-    const linkLabel = it.linkLabel || '지금 참여하기';
+    const linkLabel = it.linkLabel || '참여하러 가기';
     const href = esc(safeHref(it.link));
     const img = CAT_IMG[it.category] || CAT_IMG.survey;
     const sub = [it.duration, it.target, it.host].filter(Boolean).join(' · ');
@@ -250,7 +250,7 @@
     if (!picks.length) {
       const empty = document.createElement('div');
       empty.className = 'state-card';
-      empty.innerHTML = '<strong>오늘의 픽을 준비 중입니다</strong><span>새 공고가 올라오면 이곳에 가장 먼저 소개할게요.</span>';
+      empty.innerHTML = '<strong>아직 고른 공고가 없습니다</strong><span>새 공고가 올라오면 여기에 바로 올립니다.</span>';
       el.appendChild(empty);
       return;
     }
@@ -263,7 +263,7 @@
   function makeCard(it) {
     const dd = ddayOf(diffOf(it));
     const cat = CAT[it.category] || {};
-    const linkLabel = it.linkLabel || '접수처 바로가기';
+    const linkLabel = it.linkLabel || '접수처 보기';
     const href = esc(safeHref(it.link));
     const facts = [it.duration, it.target].filter(Boolean).join(' · ');
     const tags = Array.isArray(it.tags) && it.tags.length
@@ -327,11 +327,11 @@
     });
 
     // 결과 요약
-    let countHtml = '<strong>' + filtered.length.toLocaleString('ko-KR') + '건</strong>의 공고';
+    let countHtml = '공고 <strong>' + filtered.length.toLocaleString('ko-KR') + '건</strong>';
     if (state.cat !== 'all' && CAT[state.cat]) countHtml += ' · ' + CAT[state.cat].ko;
-    if (state.urgentOnly) countHtml += ' · 3일 내 마감';
+    if (state.urgentOnly) countHtml += ' · 3일 내 마감만';
     if (q) countHtml += ' · “' + esc(state.query.trim()) + '” 검색';
-    if (expiredCnt > 0) countHtml += ' · 마감 지난 공고 ' + expiredCnt + '건은 자동으로 숨겨요';
+    if (expiredCnt > 0) countHtml += ' · 마감 지난 공고 ' + expiredCnt + '건은 뺐습니다';
     els.resultCount.innerHTML = countHtml;
 
     if (els.resetFilters) {
@@ -343,7 +343,7 @@
     if (!filtered.length) {
       const empty = document.createElement('div');
       empty.className = 'state-card';
-      empty.innerHTML = '<strong>조건에 맞는 공고가 없습니다</strong><span>검색어나 필터를 바꿔서 다시 찾아보세요.</span>' +
+      empty.innerHTML = '<strong>조건에 맞는 공고가 없습니다</strong><span>검색어를 줄이거나 필터를 풀고 다시 찾아보세요.</span>' +
         (state.cat !== 'all' || q || state.urgentOnly ? '<br><button type="button" id="emptyResetBtn">필터 초기화</button>' : '');
       listEl.appendChild(empty);
       const resetBtn = document.getElementById('emptyResetBtn');
@@ -361,13 +361,13 @@
     if (state.loadError) {
       renderHeroPick(null);
       if (els.featuredList) {
-        els.featuredList.innerHTML = '<div class="state-card"><strong>오늘의 픽을 불러오지 못했습니다</strong><span>잠시 후 다시 시도해 주세요.</span></div>';
+        els.featuredList.innerHTML = '<div class="state-card"><strong>공고를 불러오지 못했습니다</strong><span>잠시 뒤 다시 시도해 주세요.</span></div>';
       }
-      els.list.innerHTML = '<div class="state-card"><strong>공고를 불러오지 못했습니다</strong><span>잠시 후 다시 시도해 주세요.</span><br>' +
+      els.list.innerHTML = '<div class="state-card"><strong>공고를 불러오지 못했습니다</strong><span>잠시 뒤 다시 시도해 주세요.</span><br>' +
         '<button type="button" id="retryBtn">다시 불러오기</button></div>';
       const btn = document.getElementById('retryBtn');
       if (btn) btn.addEventListener('click', load);
-      els.resultCount.textContent = '목록을 불러오지 못했어요';
+      els.resultCount.textContent = '공고를 불러오지 못했습니다';
       if (els.resetFilters) els.resetFilters.hidden = true;
       return;
     }

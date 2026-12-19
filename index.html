@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>REWARDPICK · 리워드픽 — 오늘, 10분의 가치</title>
-  <meta name="description" content="매일 오전 8시 30분, 지금 열려 있는 10분 컷 리워드 설문과 소액 공모전만 골라 담는 에디토리얼 큐레이션. 카피·네이밍, AI·영상·디자인 공모전을 마감과 보상, 소요시간과 함께 만나보세요." />
+  <title>REWARDPICK · 리워드픽 — 마감 전에, 챙겨볼 것들</title>
+  <meta name="description" content="참여해 볼 만한 리워드 설문과 카피·네이밍, AI·영상·디자인 공모전을 직접 찾아 골라 올립니다. 마감일과 보상, 걸리는 시간을 한눈에 볼 수 있게 정리합니다." />
   <meta name="robots" content="index,follow" />
   <meta name="theme-color" content="#FFFFFF" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="REWARDPICK · 리워드픽" />
-  <meta property="og:title" content="REWARDPICK · 리워드픽 — 오늘, 10분의 가치" />
-  <meta property="og:description" content="매일 아침 골라주는 10분 컷 리워드 · 소액 공모전. 오늘 바로 참여할 수 있는 공고를 에디터 픽으로 소개합니다." />
+  <meta property="og:title" content="REWARDPICK · 리워드픽 — 마감 전에, 챙겨볼 것들" />
+  <meta property="og:description" content="오늘 챙겨볼 만한 리워드 설문과 공모전. 마감이 남은 것만 골라 소개합니다." />
   <meta property="og:locale" content="ko_KR" />
   <meta property="og:image" content="https://ddicoaus6-code.github.io/reward-pick/assets/img/hero-edit.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -66,7 +66,7 @@
       <div class="wrap search-panel-inner">
         <svg class="search-ico" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
         <input id="searchInput" type="search" inputmode="search" enterkeyhint="search" autocomplete="off"
-          placeholder="검색 — 공고명 · 보상 · 주최 (예: 네이버페이, 슬로건)" aria-label="공고 검색" />
+          placeholder="공고 이름이나 보상으로 찾아보기 (예: 네이버페이, 슬로건)" aria-label="공고 검색" />
         <button type="button" class="search-clear" id="searchClear" aria-label="검색어 지우기" hidden>×</button>
         <button type="button" class="search-close" id="searchClose">CLOSE</button>
       </div>
@@ -74,11 +74,11 @@
 
     <div class="mobile-menu" id="mobileMenu" hidden>
       <nav aria-label="모바일 메뉴">
-        <a href="#featured">EDITOR'S PICK <small>오늘의 에디터 픽</small></a>
+        <a href="#featured">EDITOR'S PICK <small>에디터 픽</small></a>
         <a href="#explore" data-nav-cat="survey">10-MIN REWARD <small>10분 컷 설문</small></a>
         <a href="#explore" data-nav-cat="copy">COPY &amp; NAMING <small>카피·네이밍</small></a>
         <a href="#explore" data-nav-cat="video">AI &amp; VIDEO <small>AI·영상·디자인</small></a>
-        <a href="#channels">JOURNAL <small>브랜드 저널</small></a>
+        <a href="#channels">JOURNAL <small>운영 블로그</small></a>
       </nav>
     </div>
   </header>
@@ -88,14 +88,14 @@
     <section class="hero" id="top" aria-labelledby="heroTitle">
       <div class="hero-copy">
         <p class="hero-kicker">TODAY'S EDIT <span aria-hidden="true">—</span> <span id="updatedDate">불러오는 중…</span></p>
-        <h1 class="hero-title" id="heroTitle">오늘,<br />10분의 가치.</h1>
+        <h1 class="hero-title" id="heroTitle">마감 전에,<br />챙겨볼 것들.</h1>
         <p class="hero-lead">
-          리워드 설문부터 카피·네이밍, AI·영상 소액 공모전까지.<br />
-          매일 오전 8시 30분, 지금 열려 있는 공고만 골라 담습니다.
+          커피값이라도 되는 리워드 설문부터 슬로건·네이밍, AI 영상·디자인 공모전까지.<br />
+          마감이 남은 것만 추려서, 직접 읽고 한 줄씩 적어 둡니다.
         </p>
         <div class="hero-actions">
-          <a class="btn btn-solid" href="#featured">오늘의 픽 보기 <span class="arr" aria-hidden="true">→</span></a>
-          <a class="link-underline" href="#explore">전체 아카이브</a>
+          <a class="btn btn-solid" href="#featured">에디터 픽 보기 <span class="arr" aria-hidden="true">→</span></a>
+          <a class="link-underline" href="#explore">공고 전체 보기</a>
         </div>
 
         <dl class="hero-index" aria-label="오늘의 현황">
@@ -107,7 +107,7 @@
       </div>
 
       <figure class="hero-visual">
-        <img src="assets/img/hero-edit.jpg" alt="창가 책상 위의 검은 커피 한 잔과 접힌 신문, 노트북 — 오늘의 리워드를 고르는 아침 책상" width="895" height="1120" fetchpriority="high" decoding="async" />
+        <img src="assets/img/hero-edit.jpg" alt="창가 책상 위의 커피 한 잔과 접힌 신문, 노트북" width="895" height="1120" fetchpriority="high" decoding="async" />
         <figcaption>THE MORNING DESK <span aria-hidden="true">—</span> SEOUL, 08:30 KST</figcaption>
       </figure>
     </section>
@@ -123,12 +123,12 @@
         <header class="section-head">
           <p class="kicker">EDITOR'S PICK</p>
           <div class="section-head-row">
-            <h2 class="section-title" id="featuredTitle">이번 주의 에디터 픽</h2>
-            <p class="section-desc">마감이 가깝고 보상이 알찬, 지금 바로 참여할 수 있는 공고 세 건을 골랐습니다.</p>
+            <h2 class="section-title" id="featuredTitle">에디터가 고른 세 건</h2>
+            <p class="section-desc">설문·카피·영상에서 하나씩, 지금 신청할 만한 것만 골랐습니다.</p>
           </div>
         </header>
         <div class="pick-grid" id="featuredList" aria-live="polite">
-          <p class="loading-line">오늘의 픽을 고르는 중…</p>
+          <p class="loading-line">에디터 픽을 불러오는 중…</p>
         </div>
       </div>
     </section>
@@ -139,8 +139,8 @@
         <header class="section-head">
           <p class="kicker">ARCHIVE</p>
           <div class="section-head-row">
-            <h2 class="section-title" id="exploreTitle">전체 아카이브</h2>
-            <p class="section-desc">카테고리를 고르거나 검색으로 지금 열려 있는 공고를 찾아보세요.</p>
+            <h2 class="section-title" id="exploreTitle">공고 아카이브</h2>
+            <p class="section-desc">지금 열려 있는 공고만 모았습니다. 카테고리로 추려 보거나 검색으로 찾아보세요.</p>
           </div>
         </header>
 
@@ -171,7 +171,7 @@
         </div>
 
         <div class="archive-list" id="list" aria-label="공고 목록">
-          <div class="state-card"><strong>공고를 불러오는 중이에요</strong><span>잠시만 기다려 주세요.</span></div>
+          <div class="state-card"><strong>공고를 불러오고 있습니다</strong><span>잠깐만 기다려 주세요.</span></div>
         </div>
       </div>
     </section>
@@ -182,8 +182,8 @@
         <header class="journal-head">
           <p class="kicker kicker-light">BRAND JOURNAL</p>
           <div class="journal-head-row">
-            <h2 class="journal-title" id="channelsTitle">에디터가 직접<br />운영하는 채널.</h2>
-            <p class="journal-desc">공모전 분석부터 자취 꿀템 리뷰까지, 리워드픽 밖에서 이어지는 더 깊은 이야기를 만나보세요.</p>
+            <h2 class="journal-title" id="channelsTitle">리워드픽 밖에서도<br />글을 씁니다.</h2>
+            <p class="journal-desc">공모전은 '제롬의 room'에서, 자취·생활꿀템은 '자취·생활꿀템 노트'에서 자세히 다룹니다.</p>
           </div>
         </header>
 
@@ -195,7 +195,7 @@
             </figure>
             <p class="journal-cat">공모전 · 지원사업 분석</p>
             <h3 class="journal-name">제롬의 room</h3>
-            <p class="journal-text">알짜 공모전과 지원사업을 정리해 올리는 티스토리 채널. 응모 전 꼭 봐야 할 공고 해설을 꾸준히 올립니다.</p>
+            <p class="journal-text">알짜 공모전과 지원사업을 골라 정리해 올리는 티스토리 블로그. 응모 전에 읽어 두면 좋은 공고 해설을 씁니다.</p>
             <span class="journal-link">jtoyy.tistory.com <span aria-hidden="true">↗</span></span>
           </a>
 
@@ -217,7 +217,7 @@
               </a>
             </li>
             <li class="journal-note-item">
-              <p>매일 아침 <strong>08:30</strong>, 새 꿀템 노트와 공모전 해설이 업데이트됩니다.</p>
+              <p>꿀템 노트는 하루에도 몇 번씩, 제롬의 room은 공모전이 쌓일 때마다 새 글이 올라옵니다.</p>
             </li>
           </ul>
         </div>
@@ -244,13 +244,13 @@
               <span class="brand-sub">리워드픽</span>
             </span>
           </a>
-          <p class="footer-intro">매일 아침 8시 30분, 지금 열려 있는 10분 컷 리워드와 소액 공모전을 골라 담는 에디토리얼 큐레이션입니다.</p>
+          <p class="footer-intro">참여해 볼 만한 리워드 설문과 공모전을 직접 찾아 골라 올립니다. 마감 전에 챙길 것들만 한곳에 모아 두었습니다.</p>
           <p class="footer-updated">UPDATED <span aria-hidden="true">—</span> <strong id="footUpdated">—</strong> · EVERY DAY 08:30 KST</p>
         </div>
 
         <nav class="footer-col" aria-label="둘러보기">
           <h3>BROWSE</h3>
-          <a href="#featured">오늘의 에디터 픽</a>
+          <a href="#featured">에디터 픽</a>
           <a href="#explore" data-nav-cat="survey">10분 컷 설문</a>
           <a href="#explore" data-nav-cat="copy">카피·네이밍</a>
           <a href="#explore" data-nav-cat="video">AI·영상·디자인</a>
@@ -266,17 +266,17 @@
         <div class="footer-col footer-tips">
           <h3>NOTICE</h3>
           <ul>
-            <li>마감일은 <strong>주최 측 공고가 기준</strong>입니다. 조기 마감될 수 있어요.</li>
-            <li>선착순 이벤트는 인원이 차면 바로 닫힙니다.</li>
-            <li>주민등록번호·계좌 비밀번호를 묻는 폼은 응모하지 마세요.</li>
-            <li>당첨 연락처는 정확하게. 오타 시 재발송이 되지 않아요.</li>
+            <li>마감일은 <strong>주최 측 공식 공고</strong>가 기준입니다. 상황에 따라 일찍 닫히기도 합니다.</li>
+            <li>선착순 이벤트는 인원이 다 차면 바로 마감됩니다.</li>
+            <li>주민등록번호나 계좌 비밀번호를 묻는 폼은 응모하지 마세요.</li>
+            <li>당첨 연락처는 정확하게 적어 주세요. 오타가 있으면 안내를 받지 못합니다.</li>
           </ul>
         </div>
       </div>
 
       <div class="footer-bottom">
-        <p>© 2026 REWARDPICK · 리워드픽. 공개된 공고를 정리한 큐레이션 서비스입니다. 응모 조건·마감·시상은 반드시 주최 측 공식 공고문을 확인하세요.</p>
-        <p>일부 링크는 제휴(어필리에이트) 링크일 수 있습니다. · <a href="assets/ci-preview.html">CI PREVIEW</a></p>
+        <p>© 2026 REWARDPICK · 리워드픽. 공개된 공고를 정리해 소개하는 큐레이션입니다. 응모 조건과 마감, 시상 내용은 꼭 주최 측 공고문에서 확인하세요.</p>
+        <p>일부 링크에는 제휴(어필리에이트) 수수료가 붙습니다. · <a href="assets/ci-preview.html">CI PREVIEW</a></p>
       </div>
     </div>
   </footer>
@@ -284,7 +284,7 @@
   <button type="button" class="to-top" id="toTop" aria-label="맨 위로" hidden>TOP</button>
 
   <noscript>
-    <div class="wrap"><p class="noscript">이 페이지는 JavaScript가 필요합니다. 브라우저에서 JavaScript를 켜 주세요.</p></div>
+    <div class="wrap"><p class="noscript">이 페이지를 보려면 JavaScript가 필요합니다. 브라우저 설정에서 켜 주세요.</p></div>
   </noscript>
 
   <script src="app.js"></script>
