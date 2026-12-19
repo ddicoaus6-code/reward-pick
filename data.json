@@ -1,23 +1,27 @@
 {
-  "updated": "2026-12-19",
-  "updatedAt": "2026-12-19T04:00:00+09:00",
+  "updated": "2026-12-20",
+  "updatedAt": "2026-12-20T08:40:00+09:00",
   "source": "공모전·리워드 데일리 서치에서 정리",
   "items": [
     {
-      "id": "egg-survey-202612",
-      "title": "대한어머니회 계란 인식조사",
+      "id": "mogef-site-survey-202612",
+      "title": "성평등가족부 대표 누리집 이용만족도 조사",
       "category": "survey",
-      "due": "2026-12-19",
-      "duration": "약 7분",
+      "due": "2026-12-20",
+      "duration": "약 3분",
       "target": "누구나 (무로그인)",
-      "reward": "기프티콘 3,000원 — 선착순 800명 + 추첨 200명",
-      "rewardValue": 3000,
-      "host": "대한어머니회중앙회",
-      "link": "https://forms.gle/qfMacQre4qAkziS49",
-      "linkLabel": "설문 폼 열기",
-      "image": "assets/img/pick-egg-survey.jpg",
-      "note": "로그인 없이 구글폼 여섯 페이지, 32문항만 답하면 돼요. 선착순 800명이 차면 바로 닫혀요.",
-      "tags": ["기프티콘", "무로그인", "오늘 마감"]
+      "reward": "커피·제과 상품권 1만원 — 300명 추첨",
+      "rewardValue": 10000,
+      "host": "성평등가족부",
+      "link": "https://www.mogef.go.kr/cp/ocp/cp_ocp_s001d.do",
+      "linkLabel": "설문 페이지 열기",
+      "image": "assets/img/pick-mogef-survey.jpg",
+      "note": "로그인 없이 객관식 몇 문항이면 끝나요. 300명을 뽑는 연말 이벤트 가운데 당첨 인원이 큰 편이고, 발표는 12월 24일이에요.",
+      "tags": [
+        "1만원",
+        "무로그인",
+        "300명"
+      ]
     },
     {
       "id": "family-friendly-survey-202612",
@@ -32,7 +36,11 @@
       "link": "https://form.naver.com/response/EBjpd7nubty",
       "linkLabel": "설문 폼 열기",
       "note": "우수사례 게시물에서 시크릿 키워드 '가족친화'를 찾아 입력해요. 발표는 12/21이에요.",
-      "tags": ["CU상품권", "네이버폼", "시크릿키워드"]
+      "tags": [
+        "CU상품권",
+        "네이버폼",
+        "시크릿키워드"
+      ]
     },
     {
       "id": "daejeon-donggu-sns-202612",
@@ -47,23 +55,49 @@
       "link": "https://form.naver.com/response/GwU6sGLussh",
       "linkLabel": "설문 폼 열기",
       "note": "네이버 로그인이 필요하고, 동구 SNS 하나 이상 구독한 화면을 캡처해 붙여야 해요. 발표는 12/23이에요.",
-      "tags": ["네이버페이", "네이버폼", "구독 인증"]
+      "tags": [
+        "네이버페이",
+        "네이버폼",
+        "구독 인증"
+      ]
     },
     {
-      "id": "yangdong-slogan-202612",
-      "title": "양동시장 브랜드 슬로건 공모전",
-      "category": "copy",
-      "due": "2026-12-21",
-      "duration": "5분",
-      "target": "전 국민 누구나 (1인 1작품)",
-      "reward": "최우수 온누리상품권 5만원 외 12명 (총 20만원)",
-      "rewardValue": 50000,
-      "host": "전남광주통합특별시 서구 · 양동백년시장",
-      "link": "https://moaform.com/q/7dfcsK",
-      "linkLabel": "접수 폼 열기",
-      "image": "assets/img/pick-yangdong-slogan.jpg",
-      "note": "온라인 폼으로 접수하고, 폼에 들어가면 봇 확인이 1분쯤 걸려요. 발표는 12/24예요.",
-      "tags": ["슬로건", "온누리상품권", "무로그인"]
+      "id": "gg-panel-event-202612",
+      "title": "경기도 온라인 여론조사 연말 신규 패널 가입 이벤트",
+      "category": "survey",
+      "due": "2026-12-20",
+      "duration": "약 3분",
+      "target": "경기·서울·인천 거주 만 14세 이상",
+      "reward": "GS25 모바일 상품권 3,000원 — 1,000명 추첨",
+      "rewardValue": 3000,
+      "host": "경기도",
+      "link": "https://survey.gg.go.kr/app/cscenter/view.do?bbsSn=12&bbscttSn=82116&curPage=1",
+      "linkLabel": "이벤트 페이지 열기",
+      "note": "서울에 살아도 가입할 수 있고, 본인인증 후 패널로 가입하면 자동으로 응모돼요. 당첨자는 12월 28일에 발표해요.",
+      "tags": [
+        "GS25",
+        "1,000명",
+        "서울 가능"
+      ]
+    },
+    {
+      "id": "junggu-character-event-202612",
+      "title": "서울 중구 충무로프렌즈 캐릭터 출시 기념 이벤트",
+      "category": "survey",
+      "due": "2026-12-20",
+      "duration": "2~4분",
+      "target": "누구나 (무로그인)",
+      "reward": "투썸플레이스 아메리카노 — 1,000명 추첨",
+      "rewardValue": null,
+      "host": "서울특별시 중구청",
+      "link": "https://form.naver.com/response/1LECB8YvJHR",
+      "linkLabel": "네이버폼 열기",
+      "note": "순신의 동작에 한마디 남기기와 이순신·고복희 삼행시 짓기, 폼이 두 개로 나뉘어 있어요. 둘 다 내면 1,000명 추첨에 두 번 들어요.",
+      "tags": [
+        "아메리카노",
+        "네이버폼",
+        "삼행시"
+      ]
     },
     {
       "id": "sjcu-ai-shortform-202612",
@@ -79,7 +113,49 @@
       "linkLabel": "공고·접수 페이지",
       "image": "assets/img/pick-sjcu-ai-shortform.jpg",
       "note": "세종사이버대 유튜버학과가 여는 AI 숏폼 영상 부문이에요. AI를 활용해 만든 영상이면 돼요.",
-      "tags": ["AI영상", "숏폼"]
+      "tags": [
+        "AI영상",
+        "숏폼"
+      ]
+    },
+    {
+      "id": "yangdong-slogan-202612",
+      "title": "양동시장 브랜드 슬로건 공모전",
+      "category": "copy",
+      "due": "2026-12-21",
+      "duration": "5분",
+      "target": "전 국민 누구나 (1인 1작품)",
+      "reward": "최우수 온누리상품권 5만원 외 12명 (총 20만원)",
+      "rewardValue": 50000,
+      "host": "전남광주통합특별시 서구 · 양동백년시장",
+      "link": "https://moaform.com/q/7dfcsK",
+      "linkLabel": "접수 폼 열기",
+      "image": "assets/img/pick-yangdong-slogan.jpg",
+      "note": "온라인 폼으로 접수하고, 폼에 들어가면 봇 확인이 1분쯤 걸려요. 발표는 12/24예요.",
+      "tags": [
+        "슬로건",
+        "온누리상품권",
+        "무로그인"
+      ]
+    },
+    {
+      "id": "mediastat-ox-quiz-202612",
+      "title": "방송통계포털 12월 OX 퀴즈",
+      "category": "survey",
+      "due": "2026-12-21",
+      "duration": "1분",
+      "target": "누구나 (무로그인)",
+      "reward": "커피 기프티콘 200명 + 치킨세트 3명 + 상품권 3만원 1명",
+      "rewardValue": 30000,
+      "host": "방송미디어통신위원회 · 정보통신정책연구원",
+      "link": "https://mediastat.or.kr/kor/event/EventPage.html",
+      "linkLabel": "퀴즈 페이지 열기",
+      "note": "2024년 방송 프로그램 수출액이 수입액보다 많은지 묻는 OX 한 문제예요. 정답은 O이고, 로그인 없이 이름과 번호만 넣으면 돼요.",
+      "tags": [
+        "OX퀴즈",
+        "커피",
+        "무로그인"
+      ]
     },
     {
       "id": "thesool-survey-202612",
@@ -94,7 +170,10 @@
       "link": "https://forms.gle/pcnhPEvCL5RNvHuJ7",
       "linkLabel": "설문 폼 열기",
       "note": "로그인 없이 구글폼 여덟 페이지, 20문항이에요. 발표는 12/24예요.",
-      "tags": ["네이버페이", "무로그인"]
+      "tags": [
+        "네이버페이",
+        "무로그인"
+      ]
     },
     {
       "id": "togetherschool-survey-202612",
@@ -109,7 +188,30 @@
       "link": "https://forms.gle/SUYaGLNx97i1nQwBA",
       "linkLabel": "설문 폼 열기",
       "note": "로그인 없이 구글폼 11문항만 답하면 돼서 금방 끝나요. 발표는 12/22예요.",
-      "tags": ["편의점상품권", "무로그인", "초간단"]
+      "tags": [
+        "편의점상품권",
+        "무로그인",
+        "초간단"
+      ]
+    },
+    {
+      "id": "nl-koreanmemory-survey-202612",
+      "title": "국립중앙도서관 코리안메모리·온나루 만족도 조사",
+      "category": "survey",
+      "due": "2026-12-21",
+      "duration": "약 10분",
+      "target": "누구나 (구글 로그인)",
+      "reward": "커피 상품권 — 100명 추첨",
+      "rewardValue": null,
+      "host": "국립중앙도서관",
+      "link": "https://forms.gle/cV9t8FCJhVwjMgQj8",
+      "linkLabel": "설문 폼 열기",
+      "note": "코리안메모리와 온나루 두 서비스의 메뉴와 검색 만족도를 묻는 5점 척도 문항이에요. 발표는 12월 29일이에요.",
+      "tags": [
+        "커피상품권",
+        "구글폼",
+        "100명"
+      ]
     },
     {
       "id": "koreg-sns-survey-202612",
@@ -124,7 +226,49 @@
       "link": "https://www.instagram.com/p/Dg9QhcxC6JU/",
       "linkLabel": "인스타그램 게시물 열기",
       "note": "유튜브와 인스타그램을 팔로우한 뒤 설문에 답하고, 팔로우한 화면을 캡처해 올려야 해요.",
-      "tags": ["네이버페이", "인스타그램", "1만원"]
+      "tags": [
+        "네이버페이",
+        "인스타그램",
+        "1만원"
+      ]
+    },
+    {
+      "id": "kncap-ev5-survey-202612",
+      "title": "KNCAP 자동차안전도평가 만족도 설문 (2027 기아 EV5)",
+      "category": "survey",
+      "due": "2026-12-22",
+      "duration": "1분",
+      "target": "누구나 (무로그인)",
+      "reward": "배달의민족 쿠폰 1만원권 — 50명 추첨",
+      "rewardValue": 10000,
+      "host": "한국자동차안전평가연구원(KNCAP)",
+      "link": "https://newsletter1.cafe24.com/kncap/kia-ev5.html",
+      "linkLabel": "설문 페이지 열기",
+      "note": "기아 EV5 평가 페이지에서 네 문항만 답하면 돼요. 당첨자는 12월 24일에 개별 연락으로 알려줘요.",
+      "tags": [
+        "배민쿠폰",
+        "1만원",
+        "무로그인"
+      ]
+    },
+    {
+      "id": "itstat-survey-202612",
+      "title": "2026 ICT 통계포털(ITSTAT) 이용자 만족도 조사",
+      "category": "survey",
+      "due": "2026-12-22",
+      "duration": "약 3분",
+      "target": "누구나 (무로그인)",
+      "reward": "커피 기프티콘 — 120명 추첨",
+      "rewardValue": null,
+      "host": "정보통신정책연구원",
+      "link": "https://www.itstat.go.kr/itstat/kor/svy/SurveyDetail.html",
+      "linkLabel": "설문 페이지 열기",
+      "note": "포털 사이트 안에서 바로 답하는 설문이고 로그인이 필요 없어요. 만족도 문항 11개라 금방 끝나요.",
+      "tags": [
+        "커피",
+        "무로그인",
+        "120명"
+      ]
     },
     {
       "id": "shinan-bonsai-name-202612",
@@ -139,7 +283,11 @@
       "link": "https://www.contestkorea.com/sub/view.php?Txt_bcode=030210001&int_gbn=1&str_no=202611240019",
       "linkLabel": "공고 보기",
       "note": "신안군 누리집에서 제안서를 내려받아 이메일로 보내면 돼요. 12/23 오후 6시 마감이에요.",
-      "tags": ["네이밍", "이메일 접수", "100만원"]
+      "tags": [
+        "네이밍",
+        "이메일 접수",
+        "100만원"
+      ]
     },
     {
       "id": "recipe-video-202612",
@@ -154,7 +302,49 @@
       "link": "https://www.loud.kr/contest/view/215788/brief",
       "linkLabel": "공고·접수 페이지",
       "note": "정해진 레시피 9가지 중 하나를 골라 영상을 만들어요. 유튜브에 '일부 공개'로 올린 뒤 구글폼으로 제출하면 돼요.",
-      "tags": ["숏폼", "요리영상", "총상금 300만원"]
+      "tags": [
+        "숏폼",
+        "요리영상",
+        "총상금 300만원"
+      ]
+    },
+    {
+      "id": "kca-national-task-survey-202612",
+      "title": "2026 한국소비자원 국정과제 국민체감도 조사",
+      "category": "survey",
+      "due": "2026-12-23",
+      "duration": "약 6분",
+      "target": "관심 있는 국민 누구나 (무로그인)",
+      "reward": "디지털 온누리상품권 2만원 — 50명 추첨",
+      "rewardValue": 20000,
+      "host": "한국소비자원",
+      "link": "https://form.naver.com/response/IT7o18tHJUg",
+      "linkLabel": "설문 폼 열기",
+      "note": "혁신과제 설문이 따로 하나 더 열려 있어요. 둘 다 내도 되지만 경품은 한 번만 당첨돼요.",
+      "tags": [
+        "온누리상품권",
+        "2만원",
+        "네이버폼"
+      ]
+    },
+    {
+      "id": "kca-innovation-survey-202612",
+      "title": "2026 한국소비자원 혁신과제 국민체감도 조사",
+      "category": "survey",
+      "due": "2026-12-23",
+      "duration": "약 6분",
+      "target": "관심 있는 국민 누구나 (무로그인)",
+      "reward": "디지털 온누리상품권 2만원 — 60명 추첨",
+      "rewardValue": 20000,
+      "host": "한국소비자원",
+      "link": "https://form.naver.com/response/78Jo0sCkMwQ",
+      "linkLabel": "설문 폼 열기",
+      "note": "국정과제 설문과 함께 열려 있고 60명을 뽑아요. 12월 23일 밤 11시 59분에 마감해요.",
+      "tags": [
+        "온누리상품권",
+        "2만원",
+        "60명"
+      ]
     },
     {
       "id": "regional-sme-shortform-202612",
@@ -169,7 +359,68 @@
       "link": "https://www.tipa.or.kr/s040101/view/page/sub020101/id/17931",
       "linkLabel": "공고 보기",
       "note": "12/24 낮 12시 마감이에요. 실사 영상과 AI 영상 두 부문으로 나뉘고, 소재로 쓸 기업의 동의서가 필요해요.",
-      "tags": ["AI영상", "숏폼", "총상금 6,000만원"]
+      "tags": [
+        "AI영상",
+        "숏폼",
+        "총상금 6,000만원"
+      ]
+    },
+    {
+      "id": "mpb-policy-mvp-202612",
+      "title": "2026 기획예산처 정책 MVP 국민투표",
+      "category": "survey",
+      "due": "2026-12-24",
+      "duration": "2분",
+      "target": "누구나 (무로그인)",
+      "reward": "2만원 상당 커피 기프티콘 — 100명 추첨",
+      "rewardValue": 20000,
+      "host": "기획예산처",
+      "link": "https://mpb.opentest.kr/",
+      "linkLabel": "투표 페이지 열기",
+      "note": "올해 정책 16개 가운데 3개를 고르고 이름과 번호를 넣으면 돼요. 당첨되면 12월 30~31일에 문자로 쿠폰이 와요.",
+      "tags": [
+        "투표",
+        "커피쿠폰",
+        "2만원"
+      ]
+    },
+    {
+      "id": "sh-factchecker-quiz-202612",
+      "title": "SH 청렴일보 도전! 시민 팩트체커 퀴즈",
+      "category": "survey",
+      "due": "2026-12-24",
+      "duration": "3분",
+      "target": "누구나 (무로그인)",
+      "reward": "커피 기프티콘 — 100명 추첨",
+      "rewardValue": null,
+      "host": "서울주택도시개발공사(SH)",
+      "link": "https://form.naver.com/response/IMG7wP92VsG",
+      "linkLabel": "퀴즈 폼 열기",
+      "note": "청렴일보를 읽고 퀴즈 3문항과 정책 투표 1문항을 답하면 돼요. 12월 24일 오후 6시에 폼이 닫혀요.",
+      "tags": [
+        "퀴즈",
+        "커피",
+        "무로그인"
+      ]
+    },
+    {
+      "id": "jeju-tourdata-quiz-202612",
+      "title": "제주 관광 데이터 한 판! 퀴즈",
+      "category": "survey",
+      "due": "2026-12-27",
+      "duration": "약 7분",
+      "target": "누구나 (만점자 추첨)",
+      "reward": "네이버페이 1만원 — 50명 추첨",
+      "rewardValue": 10000,
+      "host": "제주관광공사",
+      "link": "https://data.ijto.or.kr/bbs/BBSMSTR_000000000080/view.do?nttId=H000000000980Hm1qC2e",
+      "linkLabel": "공고 보기",
+      "note": "제주 방문관광객 실태조사 표에서 답을 찾아 5문제를 풀어요. 만점을 받아야 추첨 대상에 들어가요.",
+      "tags": [
+        "네이버페이",
+        "퀴즈",
+        "1만원"
+      ]
     },
     {
       "id": "heritage-safety-2027",
@@ -184,7 +435,11 @@
       "link": "https://www.xn--o39a5rglg9hq5qvyiili2xdbobhzaca.com/summary",
       "linkLabel": "공모 요강 보기",
       "note": "영상과 포스터 두 부문, 1인 1작품이에요. 12/28 오후 6시까지예요.",
-      "tags": ["숏폼", "포스터", "총상금 1,000만원"]
+      "tags": [
+        "숏폼",
+        "포스터",
+        "총상금 1,000만원"
+      ]
     },
     {
       "id": "ebs-survey-2026",
@@ -199,7 +454,10 @@
       "link": "https://www.ebs.co.kr/customer/service/event/progressionofevent/1354589277556",
       "linkLabel": "이벤트 페이지",
       "note": "EBS 로그인이 필요해요. 당첨 발표와 배송지 입력은 2027년 1월 13일부터 19일까지예요.",
-      "tags": ["네이버페이", "400명"]
+      "tags": [
+        "네이버페이",
+        "400명"
+      ]
     },
     {
       "id": "kamco-naming-202612",
@@ -214,37 +472,106 @@
       "link": "https://form.naver.com/response/EvI2yz9ZKV7",
       "linkLabel": "접수 폼 열기",
       "note": "네이버폼으로 접수하고, 프로그램 이름과 그 뜻을 함께 적어야 해요.",
-      "tags": ["네이밍", "200만원", "네이버폼"]
+      "tags": [
+        "네이밍",
+        "200만원",
+        "네이버폼"
+      ]
     },
     {
-      "id": "airkorea-survey-2026",
-      "title": "에어코리아 고객만족도 조사",
-      "category": "survey",
-      "due": "2026-12-31",
-      "duration": "약 5분",
-      "target": "누구나",
-      "reward": "GS25 모바일 상품권 5,000원 — 200명 추첨",
-      "rewardValue": 5000,
-      "host": "한국환경공단 에어코리아",
-      "link": "https://www.airkorea.or.kr/web/eventPopup",
-      "linkLabel": "설문 열기",
-      "note": "로그인 없이 15문항에 답하면 돼요. 발표는 2027년 1월 8일이고, 한 번만 참여할 수 있어요.",
-      "tags": ["GS25상품권", "무로그인"]
+      "id": "jongno-council-character-202612",
+      "title": "종로구의회 홍보 캐릭터 공모전",
+      "category": "video",
+      "due": "2026-12-29",
+      "duration": "캐릭터 6종",
+      "target": "전 국민 누구나 (개인·3인 이하 팀)",
+      "reward": "대상 150만원 외 4명 (총 250만원) + 참가상 50명 커피 1만원",
+      "rewardValue": 1500000,
+      "host": "서울특별시 종로구의회",
+      "link": "https://council.jongno.go.kr/council/bbs/BBSMSTR_000000000524/view.do?menuNo=400039&nttId=244196",
+      "linkLabel": "공고 보기",
+      "note": "캐릭터 기본형 1종과 응용형 5종을 이름·뜻과 함께 이메일로 내요. 12월 29일 오후 6시 마감이에요.",
+      "tags": [
+        "캐릭터",
+        "디자인",
+        "참가상"
+      ]
     },
     {
-      "id": "korail-best-service-2026",
-      "title": "코레일 베스트 서비스 국민투표",
-      "category": "survey",
+      "id": "kvic-ai-shortform-202612",
+      "title": "스타트업에 날개를! 대국민 AI 영상 공모전",
+      "category": "video",
+      "due": "2026-12-29",
+      "duration": "1분 세로 영상",
+      "target": "대한민국 국민 누구나 (개인·3인 이하 팀)",
+      "reward": "총 500만원 온누리상품권 — 부문별 대상 100만원",
+      "rewardValue": 1000000,
+      "host": "한국벤처투자",
+      "link": "https://www.vcs.go.kr/web/portal/bbs/notice/132008",
+      "linkLabel": "공고 보기",
+      "note": "생성형 AI로 만든 1분 세로 영상이고, 영상에 AI 활용 문구 3초와 한국벤처투자 CI를 넣어야 해요. 12월 29일 밤 11시 59분 마감이에요.",
+      "tags": [
+        "AI영상",
+        "숏폼",
+        "온누리상품권"
+      ]
+    },
+    {
+      "id": "fira-fishing-gear-video-202612",
+      "title": "「어구는 돌아오는거야!」 영상 공모전",
+      "category": "video",
       "due": "2026-12-31",
-      "duration": "2분",
-      "target": "누구나",
-      "reward": "아메리카노 기프티콘 — 500명 추첨",
-      "rewardValue": null,
-      "host": "한국철도공사(코레일)",
-      "link": "https://info.korail.com/info/selectBbsNttView.do?bbsNo=200&integrDeptCode=&key=910&nttNo=27711&pageIndex=1&searchCnd=all&searchCtgry=&searchKrwd=",
-      "linkLabel": "공지 보기",
-      "note": "'코레일+' 앱이나 코레일 홈페이지 고객참여 > 고객설문에서 할 수 있어요. 마음에 드는 서비스 3개를 고르면 돼요.",
-      "tags": ["커피쿠폰", "투표", "코레일+"]
+      "duration": "1분 내외 숏폼",
+      "target": "대한민국 국민 누구나 (개인·4인 이하 팀)",
+      "reward": "총 1,230만원 온누리상품권 — 영상 대상 300만원",
+      "rewardValue": 3000000,
+      "host": "한국수산자원공단",
+      "link": "https://www.renet-contest.com/summary",
+      "linkLabel": "공고 보기",
+      "note": "폐어구 문제나 어구·부표 보증금제를 1분 내외 영상으로 풀어내요. 생성형 AI로 만든 작품은 낼 수 없고, 12월 31일 오후 4시 마감이에요.",
+      "tags": [
+        "숏폼",
+        "온누리상품권",
+        "실사촬영"
+      ]
+    },
+    {
+      "id": "bomnaln-ai-202612",
+      "title": "봄날엔, Ai런 맛 어때? 공모전",
+      "category": "video",
+      "due": "2026-12-31",
+      "duration": "AI 이미지·20~40초 영상",
+      "target": "만 14세 이상 누구나 (개인·4인 이하 팀)",
+      "reward": "총 400만원 — 대상 200만원 · 최우수 2명 각 100만원",
+      "rewardValue": 2000000,
+      "host": "봄날엔",
+      "link": "https://docs.google.com/forms/d/1H2bM69SiWAqEcrwGUfYUR5rCUge5iiE2X49j3bAEnto/viewform",
+      "linkLabel": "접수 폼 열기",
+      "note": "AI로 새로운 디저트 맛과 모양을 그려 인스타그램에 공개로 올리고, 구글폼으로 신청서를 내면 돼요. 12월 31일 마감이에요.",
+      "tags": [
+        "AI이미지",
+        "디저트",
+        "인스타그램"
+      ]
+    },
+    {
+      "id": "mpm-recommend-slogan-202612",
+      "title": "국민추천제 홍보 문구 공모 — 우리가 쓰는 국민추천제 첫 문장",
+      "category": "copy",
+      "due": "2026-12-31",
+      "duration": "5분",
+      "target": "국민 누구나",
+      "reward": "최우수 2명 10만원 · 우수 3명 5만원 + 참여자 165명 커피 1만원 쿠폰",
+      "rewardValue": 100000,
+      "host": "인사혁신처",
+      "link": "https://www.mpm.go.kr/mpm/comm/newsInnoNotice/?cntId=1931&mode=view",
+      "linkLabel": "공고 보기",
+      "note": "대표 문구 20자 내외에 부가 문구 50자, 제안 사유 300자를 함께 적어 네이버폼으로 내요. 12월 31일 밤 11시 30분 마감이에요.",
+      "tags": [
+        "문구",
+        "네이밍",
+        "커피쿠폰"
+      ]
     },
     {
       "id": "gifthada-slogan-202612",
@@ -259,22 +586,11 @@
       "link": "https://www.contestkorea.com/sub/view.php?Txt_bcode=030210001&int_gbn=1&str_no=202611270004",
       "linkLabel": "공고 보기",
       "note": "20자 이내 슬로건이면 되고, 이메일로 접수해요.",
-      "tags": ["슬로건", "20자 이내", "이메일 접수"]
-    },
-    {
-      "id": "witty-banner-design-202612",
-      "title": "위티배너 현수막 디자인 공모전",
-      "category": "video",
-      "due": "2026-12-31",
-      "duration": "디자인 1점",
-      "target": "누구나 (AI 이미지 가능)",
-      "reward": "총상금 180만원 + 유효 출품 전원 아메리카노",
-      "rewardValue": null,
-      "host": "그린애드",
-      "link": "https://www.contestkorea.com/sub/view.php?Txt_bcode=030610001&Txt_gbn=1&str_no=202612150001",
-      "linkLabel": "공고 보기",
-      "note": "레터박스형 현수막을 새로 디자인하는 공모전이에요. 규격만 맞추면 색상과 배치는 자유예요.",
-      "tags": ["디자인", "현수막", "AI 이미지"]
+      "tags": [
+        "슬로건",
+        "20자 이내",
+        "이메일 접수"
+      ]
     },
     {
       "id": "kbank-year-end-2026",
@@ -289,7 +605,10 @@
       "link": "https://www.kbanknow.com",
       "linkLabel": "케이뱅크 홈페이지",
       "note": "케이뱅크 앱 혜택 탭에서 참여하고, 친구 링크로는 하루 최대 10번까지 할 수 있어요. 밤 11시 55분부터 12시 5분까지는 점검 시간이에요.",
-      "tags": ["현금", "앱 전용"]
+      "tags": [
+        "현금",
+        "앱 전용"
+      ]
     },
     {
       "id": "kbsec-marketing-agree-2026",
@@ -304,7 +623,86 @@
       "link": "https://www.kbsec.com",
       "linkLabel": "KB증권 홈페이지",
       "note": "이벤트 페이지에서 신청하고 KB증권과 계열사 마케팅 수신에 동의해야 해요. 경품은 1월 중에 지급돼요.",
-      "tags": ["스타벅스", "선착순", "마케팅 동의"]
+      "tags": [
+        "스타벅스",
+        "선착순",
+        "마케팅 동의"
+      ]
+    },
+    {
+      "id": "airkorea-survey-2026",
+      "title": "에어코리아 고객만족도 조사",
+      "category": "survey",
+      "due": "2026-12-31",
+      "duration": "약 5분",
+      "target": "누구나",
+      "reward": "GS25 모바일 상품권 5,000원 — 200명 추첨",
+      "rewardValue": 5000,
+      "host": "한국환경공단 에어코리아",
+      "link": "https://www.airkorea.or.kr/web/eventPopup",
+      "linkLabel": "설문 열기",
+      "note": "로그인 없이 15문항에 답하면 돼요. 발표는 2027년 1월 8일이고, 한 번만 참여할 수 있어요.",
+      "tags": [
+        "GS25상품권",
+        "무로그인"
+      ]
+    },
+    {
+      "id": "korail-best-service-2026",
+      "title": "코레일 베스트 서비스 국민투표",
+      "category": "survey",
+      "due": "2026-12-31",
+      "duration": "2분",
+      "target": "누구나",
+      "reward": "아메리카노 기프티콘 — 500명 추첨",
+      "rewardValue": null,
+      "host": "한국철도공사(코레일)",
+      "link": "https://info.korail.com/info/selectBbsNttView.do?bbsNo=200&integrDeptCode=&key=910&nttNo=27711&pageIndex=1&searchCnd=all&searchCtgry=&searchKrwd=",
+      "linkLabel": "공지 보기",
+      "note": "'코레일+' 앱이나 코레일 홈페이지 고객참여 > 고객설문에서 할 수 있어요. 마음에 드는 서비스 3개를 고르면 돼요.",
+      "tags": [
+        "커피쿠폰",
+        "투표",
+        "코레일+"
+      ]
+    },
+    {
+      "id": "witty-banner-design-202612",
+      "title": "위티배너 현수막 디자인 공모전",
+      "category": "video",
+      "due": "2026-12-31",
+      "duration": "디자인 1점",
+      "target": "누구나 (AI 이미지 가능)",
+      "reward": "총상금 180만원 + 유효 출품 전원 아메리카노",
+      "rewardValue": null,
+      "host": "그린애드",
+      "link": "https://www.contestkorea.com/sub/view.php?Txt_bcode=030610001&Txt_gbn=1&str_no=202612150001",
+      "linkLabel": "공고 보기",
+      "note": "레터박스형 현수막을 새로 디자인하는 공모전이에요. 규격만 맞추면 색상과 배치는 자유예요.",
+      "tags": [
+        "디자인",
+        "현수막",
+        "AI 이미지"
+      ]
+    },
+    {
+      "id": "seoul-edu-quiz-202612",
+      "title": "서울, 모두를 위한 기본교육 공익캠페인 퀴즈 3종",
+      "category": "survey",
+      "due": "2026-12-31",
+      "duration": "약 5분",
+      "target": "전국 누구나 (무로그인)",
+      "reward": "치킨·케이크·피자 각 15명 + 커피 각 150명 (총 495명)",
+      "rewardValue": null,
+      "host": "서울특별시교육청 · 다음(Daum)",
+      "link": "https://campaign.daum-kg.net/edu4all/",
+      "linkLabel": "캠페인 페이지 열기",
+      "note": "코너가 세 개로 따로 응모해서 세 번 추첨 기회가 있어요. 당첨 명단은 2027년 1월 8일 오전 11시에 페이지에 올라와요.",
+      "tags": [
+        "퀴즈",
+        "커피",
+        "495명"
+      ]
     },
     {
       "id": "newtake-ai-video-2027",
@@ -319,7 +717,30 @@
       "link": "https://aikive.com/community/announcement/01a20c9c1633742fa08e26a19ec4bfd5",
       "linkLabel": "공고 보기",
       "note": "PASS 본인인증이 꼭 필요해요. AI 스토리텔링과 AI 광고 두 부문이고, 마감일 밤 11시 59분까지예요.",
-      "tags": ["AI영상", "숏드라마", "현금 2,200만원"]
+      "tags": [
+        "AI영상",
+        "숏드라마",
+        "현금 2,200만원"
+      ]
+    },
+    {
+      "id": "kriss-60s-shortform-2027",
+      "title": "2027 KRISS 60초 숏폼 공모전 — 측정으로 소개해요",
+      "category": "video",
+      "due": "2027-01-29",
+      "duration": "15~60초 세로 영상",
+      "target": "대한민국 국민 누구나 (개인·팀)",
+      "reward": "총 200만원 — 대상 100만원 · 우수상 2명 각 30만원",
+      "rewardValue": 1000000,
+      "host": "한국표준과학연구원(KRISS)",
+      "link": "https://www.kriss.re.kr/board.es?act=view&bid=0002&list_no=63973&mid=a10503000000",
+      "linkLabel": "공고 보기",
+      "note": "일상 속 사물과 시간을 숫자와 단위로 측정해 60초 세로 영상으로 만들어요. 신청서와 영상을 ZIP 하나로 묶어 이메일로 내요.",
+      "tags": [
+        "숏폼",
+        "영상",
+        "100만원"
+      ]
     }
   ]
 }
