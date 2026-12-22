@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-22",
-  "updatedAt": "2026-12-22T09:30:00+09:00",
+  "updatedAt": "2026-12-22T22:45:00+09:00",
   "source": "공모전·리워드 데일리 서치에서 정리",
   "items": [
     {
@@ -40,120 +40,6 @@
         "커피",
         "무로그인",
         "120명"
-      ]
-    },
-    {
-      "id": "kncap-ev5-survey-202612",
-      "title": "KNCAP 자동차안전도평가 만족도 설문 (2027 기아 EV5)",
-      "category": "survey",
-      "due": "2026-12-22",
-      "duration": "1분",
-      "target": "누구나 (무로그인)",
-      "reward": "배달의민족 쿠폰 1만원권 — 50명 추첨",
-      "rewardValue": 10000,
-      "host": "한국자동차안전평가연구원(KNCAP)",
-      "link": "https://newsletter1.cafe24.com/kncap/kia-ev5.html",
-      "linkLabel": "설문 페이지 열기",
-      "note": "기아 EV5 평가 페이지에서 네 문항만 답하면 돼요. 당첨자는 12월 24일에 개별 연락으로 알려줘요. 지금은 사이트 트래픽이 초과돼 페이지가 열리지 않아요.",
-      "tags": [
-        "배민쿠폰",
-        "1만원",
-        "무로그인"
-      ]
-    },
-    {
-      "id": "koreg-sns-survey-202612",
-      "title": "신용보증재단중앙회 SNS 만족도 조사",
-      "category": "survey",
-      "due": "2026-12-22",
-      "duration": "약 4분",
-      "target": "누구나 (1인 1회)",
-      "reward": "네이버페이 10,000원 — 500명 추첨",
-      "rewardValue": 10000,
-      "host": "신용보증재단중앙회",
-      "link": "https://www.instagram.com/p/Dg9QhcxC6JU/",
-      "linkLabel": "인스타그램 게시물 열기",
-      "note": "유튜브와 인스타그램을 팔로우한 뒤 설문에 답하고, 팔로우한 화면을 캡처해 올려야 해요. 팔로우 화면을 캡처해 올리지 않으면 추첨에서 빠져요.",
-      "tags": [
-        "네이버페이",
-        "인스타그램",
-        "1만원"
-      ]
-    },
-    {
-      "id": "cultureportal-event-202612",
-      "title": "문화포털 문화취향·관심정보 등록 이벤트",
-      "category": "survey",
-      "due": "2026-12-22",
-      "duration": "약 2분",
-      "target": "문화포털 회원 누구나",
-      "reward": "네이버페이 1만원 — 350명 추첨",
-      "rewardValue": 10000,
-      "host": "문화포털",
-      "link": "https://www.culture.go.kr/portal/event/eventDec2026/list.do?menuNo=200182",
-      "linkLabel": "이벤트 페이지 열기",
-      "note": "문화포털 회원으로 로그인한 뒤 문화취향과 관심정보를 등록하면 돼요. 회원만 참여할 수 있고 한 번만 응모돼요.",
-      "tags": [
-        "네이버페이",
-        "350명",
-        "회원전용"
-      ]
-    },
-    {
-      "id": "childcare-evaluation-survey-202612",
-      "title": "2024년 개정 어린이집 평가제 2026년 대국민 의견조사",
-      "category": "survey",
-      "due": "2026-12-22",
-      "duration": "3~5분",
-      "target": "보육정책에 관심 있는 누구나 (무로그인)",
-      "reward": "커피 기프티콘 — 300명 추첨",
-      "rewardValue": 5000,
-      "host": "한국영유아보육·교육진흥원 · 한국갤럽",
-      "link": "https://www.kicece.or.kr/kcpi/cyberpr/noti/detail.do?colContentsSeq=87405",
-      "linkLabel": "공지 보기",
-      "note": "공지의 설문 링크로 들어가 갤럽 설문에 답해요. 부모와 보육교직원 모두 참여할 수 있고 발표는 12월 30일 문자로 알려줘요.",
-      "tags": [
-        "커피",
-        "300명",
-        "무로그인"
-      ]
-    },
-    {
-      "id": "ggvc-video-survey-202612",
-      "title": "2026 경기도자원봉사센터 홍보영상 만족도 조사",
-      "category": "survey",
-      "due": "2026-12-22",
-      "duration": "2~3분",
-      "target": "누구나",
-      "reward": "카페 기프티콘 — 200명 추첨",
-      "rewardValue": 5000,
-      "host": "경기도자원봉사센터",
-      "link": "https://www.ggvc.or.kr/",
-      "linkLabel": "센터 홈페이지",
-      "note": "홍보영상을 본 뒤 모아폼으로 만족도를 답해요. 발표는 12월 23일 개별 안내로 알려줘요.",
-      "tags": [
-        "카페",
-        "200명",
-        "모아폼"
-      ]
-    },
-    {
-      "id": "ktplaza-renewal-quiz-202612",
-      "title": "KT플라자 리뉴얼 기념 온라인 퀴즈",
-      "category": "survey",
-      "due": "2026-12-22",
-      "duration": "2~3분",
-      "target": "누구나 (네이버 로그인)",
-      "reward": "올리브영 모바일 상품권 1만원 — 100명 추첨",
-      "rewardValue": 10000,
-      "host": "KT플라자",
-      "link": "https://ktplaza.co.kr/event/2026-12-renewal-quiz/",
-      "linkLabel": "퀴즈 페이지 열기",
-      "note": "퀴즈 정답 한 문제와 채널 인증(네이버 블로그·카카오톡 채널 등)을 네이버폼으로 내요. 인증 채널이 많을수록 당첨 확률이 올라가요.",
-      "tags": [
-        "퀴즈",
-        "올리브영",
-        "네이버폼"
       ]
     },
     {
@@ -540,25 +426,6 @@
         "캐릭터",
         "디자인",
         "참가상"
-      ]
-    },
-    {
-      "id": "kvic-ai-shortform-202612",
-      "title": "스타트업에 날개를! 대국민 AI 영상 공모전",
-      "category": "video",
-      "due": "2026-12-29",
-      "duration": "1분 세로 영상",
-      "target": "대한민국 국민 누구나 (개인·3인 이하 팀)",
-      "reward": "총 500만원 온누리상품권 — 부문별 대상 100만원",
-      "rewardValue": 1000000,
-      "host": "한국벤처투자",
-      "link": "https://www.vcs.go.kr/web/portal/bbs/notice/132008",
-      "linkLabel": "공고 보기",
-      "note": "생성형 AI로 만든 1분 세로 영상이고, 영상에 AI 활용 문구 3초와 한국벤처투자 CI를 넣어야 해요. 12월 29일 밤 11시 59분 마감이에요.",
-      "tags": [
-        "AI영상",
-        "숏폼",
-        "온누리상품권"
       ]
     },
     {
@@ -985,25 +852,6 @@
       ]
     },
     {
-      "id": "newtake-ai-video-2027",
-      "title": "뉴테이크 AI 영상 공모전 — NEW TAKE ON AI",
-      "category": "video",
-      "due": "2027-01-05",
-      "duration": "AI 영상 최대 4편",
-      "target": "만 14세 이상 누구나 (개인·팀)",
-      "reward": "총 5,024만원 상당 — 현금 2,200만원 (통합 대상 현금 1,000만원)",
-      "rewardValue": 10000000,
-      "host": "스튜디오프리윌루전 · AI-Kive",
-      "link": "https://aikive.com/community/announcement/01a20c9c1633742fa08e26a19ec4bfd5",
-      "linkLabel": "공고 보기",
-      "note": "PASS 본인인증이 꼭 필요해요. AI 스토리텔링과 AI 광고 두 부문이고, 마감일 밤 11시 59분까지예요.",
-      "tags": [
-        "AI영상",
-        "숏드라마",
-        "현금 2,200만원"
-      ]
-    },
-    {
       "id": "mmca-exhibition-awards-2027",
       "title": "국립현대미술관 2026 나만의 전시 어워즈",
       "category": "survey",
@@ -1020,25 +868,6 @@
         "네이버로그인",
         "다이소 3천원",
         "100명"
-      ]
-    },
-    {
-      "id": "wanggeon-curry-ai-shortform-2027",
-      "title": "왕건카레 AI 숏폼 공모전",
-      "category": "video",
-      "due": "2027-01-11",
-      "duration": "AI 홍보 영상 1편",
-      "target": "누구나 (개인·3인 이하 팀)",
-      "reward": "총 200만원 — 대상 100만원 · 최우수 50만원",
-      "rewardValue": 1000000,
-      "host": "왕건카레 · 킨다그로스",
-      "link": "https://thinkyou.co.kr/contest/68619/",
-      "linkLabel": "공고 보기",
-      "note": "AI로 만든 왕건카레 홍보 영상이에요. 로고와 해시태그를 넣어 SNS에 전체 공개로 올린 뒤 구글폼으로 제출해요. 1월 11일 밤 11시 59분 마감이에요.",
-      "tags": [
-        "AI영상",
-        "숏폼",
-        "대상 100만원"
       ]
     },
     {
