@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-24",
-  "updatedAt": "2026-12-24T08:52:00+09:00",
+  "updatedAt": "2026-12-24T12:45:00+09:00",
   "source": "공모전·리워드 데일리 서치 (매일 08:30 자동 갱신)",
   "items": [
     {
@@ -1703,25 +1703,6 @@
         "영상",
         "숏폼",
         "300만원"
-      ]
-    },
-    {
-      "id": "vivid-replay25-ai-video-2027",
-      "title": "VIVID RE:PLAY 2.5 AI 영상 창작 공모전",
-      "category": "video",
-      "due": "2027-01-11",
-      "duration": "60초 이상(리장르) / 15초 이상(밈)",
-      "target": "만 15세 이상 누구나 (개인·팀)",
-      "reward": "총 800만원 — 리장르 1등 250만원 · 밈 미션 1등 50만원 외 (총 20편)",
-      "rewardValue": 2500000,
-      "host": "VIVID",
-      "link": "https://vivid.ing/support/notice/86?category=CONTEST",
-      "linkLabel": "공모 공고 보기",
-      "note": "VIVID 숏폼드라마 IP 세 편 가운데 골라 리장르나 밈 미션으로 세로 9:16 영상을 만들어요. 1월 11일 오전 11시 마감이고 발표는 1월 21일이에요.",
-      "tags": [
-        "AI영상",
-        "숏폼",
-        "250만원"
       ]
     },
     {
