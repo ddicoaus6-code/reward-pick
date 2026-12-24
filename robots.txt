@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ddicoaus6-code.github.io/reward-pick/sitemap.xml
