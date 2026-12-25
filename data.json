@@ -1,86 +1,8 @@
 {
-  "updated": "2026-12-25",
-  "updatedAt": "2026-12-25T08:45:00+09:00",
+  "updated": "2026-12-26",
+  "updatedAt": "2026-12-26T08:45:00+09:00",
   "source": "공모전·리워드 데일리 서치 (매일 08:30 자동 갱신)",
   "items": [
-    {
-      "id": "donghak-quiz-202612",
-      "title": "동학농민혁명기념재단 12월 홈페이지 퀴즈",
-      "category": "survey",
-      "due": "2026-12-25",
-      "duration": "약 2분",
-      "target": "누구나 (로그인 없음)",
-      "reward": "네이버페이 상품권 1만원권 — 30명 추첨",
-      "rewardValue": 10000,
-      "host": "동학농민혁명기념재단",
-      "link": "https://www.1894.or.kr/main/?menu=346&mode=write&no=23",
-      "linkLabel": "퀴즈 페이지 열기",
-      "note": "재단 홈페이지에서 12월 퀴즈 정답을 적어 내면 돼요. 12월 25일 마감이에요.",
-      "tags": [
-        "네이버페이",
-        "1만원",
-        "30명",
-        "퀴즈"
-      ]
-    },
-    {
-      "id": "nongdukkot-survey-202612",
-      "title": "2026 소식지 《녹두꽃》 만족도 조사",
-      "category": "survey",
-      "due": "2026-12-25",
-      "duration": "약 3분",
-      "target": "누구나 (네이버 로그인)",
-      "reward": "맘스터치 싸이버거 세트 — 15명 추첨",
-      "rewardValue": null,
-      "host": "동학농민혁명기념재단",
-      "link": "https://naver.me/GrgKtzdz",
-      "linkLabel": "설문 폼 열기",
-      "note": "소식지를 얼마나 자주 보는지와 개선 의견을 묻는 다섯 페이지 설문이에요. 네이버 로그인이 필요하고, 당첨자는 개별 연락으로 알려줘요.",
-      "tags": [
-        "싸이버거",
-        "15명",
-        "네이버폼"
-      ]
-    },
-    {
-      "id": "nps-webzine-quiz-202612",
-      "title": "국민연금 웹진 《내 곁에 국민연금》 하반기호 OX 퀴즈",
-      "category": "survey",
-      "due": "2026-12-25",
-      "duration": "약 4분",
-      "target": "누구나 (로그인 없음)",
-      "reward": "편의점 기프티콘 — 15명 추첨",
-      "rewardValue": null,
-      "host": "국민연금공단",
-      "link": "https://form.naver.com/response/GPydxAZDVPH",
-      "linkLabel": "퀴즈 폼 열기",
-      "note": "웹진 하반기호를 읽고 OX 퀴즈에 답하는 이벤트예요. 같은 웹진에 초성 퀴즈와 독자 목소리 코너도 따로 있어요. 12월 25일 밤 11시 30분 마감이에요.",
-      "tags": [
-        "퀴즈",
-        "웹진",
-        "15명",
-        "네이버폼"
-      ]
-    },
-    {
-      "id": "sony-eco-quiz-202612",
-      "title": "Eco Quiz 2026년 11~12월",
-      "category": "survey",
-      "due": "2026-12-25",
-      "duration": "약 1분",
-      "target": "누구나 (무로그인)",
-      "reward": "네이버포인트 1만원 — 10명 추첨",
-      "rewardValue": 10000,
-      "host": "소니코리아",
-      "link": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=il3GZliRIUWi2GZJY9tI5P_jc6Gb6zBKj5kIeE7fImdUNVFTTTBTOFlRMUxDUENBTEswMDVMU0tSWC4u",
-      "linkLabel": "퀴즈 풀기",
-      "note": "한 문제짜리 짧은 환경 퀴즈예요. 1분이면 끝나고 12월 25일 마감이에요.",
-      "tags": [
-        "퀴즈",
-        "네이버포인트",
-        "1분"
-      ]
-    },
     {
       "id": "gwangsan-diary-event-202612",
       "title": "2027 광산구보 다이어리 이벤트",
@@ -2109,6 +2031,306 @@
         "보드게임",
         "기획",
         "200만원"
+      ]
+    },
+    {
+      "id": "gugak-dic-initial-202612",
+      "title": "국립국악원 국악사전 인물편 공개 기념 초성 이벤트",
+      "category": "survey",
+      "due": "2026-12-27",
+      "duration": "약 3분",
+      "target": "누구나 (무로그인)",
+      "reward": "커피 기프티콘 — 50명 추첨",
+      "rewardValue": 5000,
+      "host": "국립국악원",
+      "link": "https://docs.google.com/forms/d/e/1FAIpQLSf_1IQpJeoEozmMnNROgWDXXaX945lmnAmxYUHkmHWF1oBY4Q/viewform",
+      "linkLabel": "퀴즈 응모하기",
+      "note": "내 이름이나 별명과 초성이 같은 국악인을 국악사전 인물편에서 찾아 표제어와 링크를 적어요. 로그인 없이 3분이면 되고 12월 27일 마감이에요.",
+      "tags": [
+        "초성퀴즈",
+        "커피",
+        "50명",
+        "무로그인"
+      ]
+    },
+    {
+      "id": "nmf-homepage-survey-202612",
+      "title": "국립박물관문화재단 2026년도 누리집 만족도 조사",
+      "category": "survey",
+      "due": "2026-12-27",
+      "duration": "약 3분",
+      "target": "누구나 (무로그인)",
+      "reward": "커피 기프티콘 — 추첨 (인원 미표기)",
+      "rewardValue": 5000,
+      "host": "국립박물관문화재단",
+      "link": "https://form.naver.com/response/A2bCh8gFUVm",
+      "linkLabel": "설문 참여하기",
+      "note": "누리집을 처음 봐도 '첫 방문'을 고르고 16문항에 답하면 돼요. 주관식 두 칸은 한 줄씩 적어야 넘어가요. 12월 27일 밤 11시 마감이에요.",
+      "tags": [
+        "설문",
+        "커피",
+        "무로그인",
+        "네이버폼"
+      ]
+    },
+    {
+      "id": "ttobongee-ai-goods-202612",
+      "title": "또봉이통닭 AI 굿즈 인스타그램 공모전",
+      "category": "video",
+      "due": "2026-12-27",
+      "duration": "AI 이미지·영상 자유 형식",
+      "target": "제한 없음 (1인 다수 출품 가능)",
+      "reward": "대상 10만원 모바일 금액권 · 우수 2명 각 5만원 · 참여 10명 메뉴 상품권",
+      "rewardValue": 100000,
+      "host": "또봉이통닭",
+      "link": "https://blog.naver.com/ttobo99/224524743253",
+      "linkLabel": "공모 공고 보기",
+      "note": "또봉이통닭 메뉴로 AI 가상 굿즈를 만들어 로고를 넣고, 해시태그와 함께 인스타그램에 올려요. 공식 계정을 팔로우·태그하고 공모 게시글에 '참여 완료' 댓글까지 달아야 해요. 12월 27일 마감이에요.",
+      "tags": [
+        "AI굿즈",
+        "인스타그램",
+        "로고 필수",
+        "대상 10만원"
+      ]
+    },
+    {
+      "id": "insect-cook-shortform-202612",
+      "title": "곤충요리 숏폼 공모전",
+      "category": "video",
+      "due": "2026-12-28",
+      "duration": "30~60초 세로 영상",
+      "target": "대한민국 거주 누구나 (개인·4인 이하 팀)",
+      "reward": "총 170만원 — 대상 100만원 · 최우수 50만원 · 우수 20만원",
+      "rewardValue": 1000000,
+      "host": "원광대학교 앵커사업단",
+      "link": "https://insectcook.com/summary",
+      "linkLabel": "공모 요강 보기",
+      "note": "식용곤충 9종으로 요리하는 과정을 30~60초 세로 영상으로 담아요. 실제로 요리해서 찍어야 하고 일상요리·창작요리형은 AI를 쓸 수 없어요. 12월 28일 마감이에요.",
+      "tags": [
+        "숏폼",
+        "요리",
+        "식용곤충",
+        "대상 100만원"
+      ]
+    },
+    {
+      "id": "aviation-museum-comment-202612",
+      "title": "국립항공박물관 홈페이지 오픈 기념 응원 댓글 이벤트",
+      "category": "survey",
+      "due": "2026-12-31",
+      "duration": "약 1분",
+      "target": "누구나 (무로그인 · 1인 1회)",
+      "reward": "투썸플레이스 아메리카노 — 100명 추첨",
+      "rewardValue": 5000,
+      "host": "국립항공박물관",
+      "link": "https://www.aviation.or.kr/kor/51/event",
+      "linkLabel": "댓글 이벤트 참여",
+      "note": "홈페이지 새단장을 축하하는 한마디를 100자 이내로 남기면 돼요. 이름과 휴대전화만 적으면 되고 로그인은 없어요. 12월 31일 오후 6시 마감이에요.",
+      "tags": [
+        "댓글",
+        "투썸",
+        "100명",
+        "무로그인"
+      ]
+    },
+    {
+      "id": "kofice-hallyu-survey-202612",
+      "title": "KOFICE 2026 해외한류실태조사 만족도 조사",
+      "category": "survey",
+      "due": "2026-12-31",
+      "duration": "약 3분",
+      "target": "누구나 (무로그인 · 로봇 확인 있음)",
+      "reward": "커피 기프티콘 5,000원권 — 100명 추첨",
+      "rewardValue": 5000,
+      "host": "한국국제문화교류진흥원(KOFICE)",
+      "link": "https://kstat.surveys.kr/2026/P26120804/index.asp?ResType=4D4302D4F0",
+      "linkLabel": "설문 참여하기",
+      "note": "해외한류실태조사 보고서를 어떻게 활용했는지 묻는 설문이에요. 첫 화면에 로봇 확인이 있고 직접 응답만 인정돼요. 12월 31일 마감이에요.",
+      "tags": [
+        "설문",
+        "커피",
+        "100명",
+        "한류"
+      ]
+    },
+    {
+      "id": "komipo-vision2040-survey-202612",
+      "title": "한국중부발전 「비전 2040」 전략 공유도 설문조사",
+      "category": "survey",
+      "due": "2026-12-31",
+      "duration": "약 5분",
+      "target": "누구나 (이해관계자 유형 '기타(일반 국민)' 선택)",
+      "reward": "투썸플레이스 아메리카노 T — 100명 추첨",
+      "rewardValue": 5000,
+      "host": "한국중부발전",
+      "link": "https://form.naver.com/response/BTPcSQhcKOc",
+      "linkLabel": "설문 참여하기",
+      "note": "비전 2040 전략 체계도를 보고 12문항에 답한 뒤 개선 의견을 적어요. 이해관계자 유형에서 '기타(일반 국민)'를 고르면 참여할 수 있어요. 12월 31일 오후 6시 마감이에요.",
+      "tags": [
+        "설문",
+        "투썸",
+        "100명",
+        "네이버폼"
+      ]
+    },
+    {
+      "id": "scnu-green-space-survey-202612",
+      "title": "국립순천대 글로컬대학사업단 2026년 청년 문화공간 이용 만족도 조사",
+      "category": "survey",
+      "due": "2026-12-31",
+      "duration": "약 4분",
+      "target": "누구나 (무로그인)",
+      "reward": "커피쿠폰 — 40명 추첨",
+      "rewardValue": 5000,
+      "host": "국립순천대학교 글로컬대학사업단",
+      "link": "https://form.naver.com/response/D25PZOD6WD3",
+      "linkLabel": "설문 참여하기",
+      "note": "대학본부 앞 녹지공간을 새로 단장한 뒤 이용 만족도를 물어요. 가 본 적 없어도 '이용한 적 없음'을 고르고 참여할 수 있어요. 12월 31일 밤 11시 30분 마감이에요.",
+      "tags": [
+        "설문",
+        "커피",
+        "40명",
+        "무로그인"
+      ]
+    },
+    {
+      "id": "sjcu-accounting-notes-202612",
+      "title": "나는 이렇게 공부했다! 회계·세법 비밀 노트 공모전",
+      "category": "copy",
+      "due": "2026-12-31",
+      "duration": "학습 수기 1편",
+      "target": "일반인 누구나",
+      "reward": "총 150만원 — 대상 50만원 · 최우수 3명 각 20만원 · 우수 3명 각 10만원 · 장려 2명 각 5만원",
+      "rewardValue": 500000,
+      "host": "세종사이버대학교 세무·회계·금융학과",
+      "link": "https://home.sjcu.ac.kr/accounting/news/notice.do?articleNo=139936&mode=view",
+      "linkLabel": "공모 공고 보기",
+      "note": "회계·세법 공부를 이겨 낸 나만의 공부법을 수기로 적어 이메일(management02@sjcu.ac.kr)로 내요. 한글·워드·PPT 아무 형식이나 돼요. 12월 31일 마감이에요.",
+      "tags": [
+        "수기",
+        "공부법",
+        "이메일 접수",
+        "대상 50만원"
+      ]
+    },
+    {
+      "id": "suncheon-newsletter-survey-202612",
+      "title": "순천시 2026년 순천소식지 만족도 설문조사",
+      "category": "survey",
+      "due": "2026-12-31",
+      "duration": "약 5분",
+      "target": "전국 누구나 (무로그인)",
+      "reward": "모바일 기프티콘 1만원 상당 — 50명 추첨",
+      "rewardValue": 10000,
+      "host": "순천시",
+      "link": "https://form.naver.com/response/KR6kMKBvSHQ",
+      "linkLabel": "설문 참여하기",
+      "note": "순천소식지를 얼마나 읽었는지 묻는 12문항 설문이에요. 순천시민이 아니어도 참여할 수 있고 12월 31일 마감이에요.",
+      "tags": [
+        "설문",
+        "기프티콘 1만원",
+        "50명",
+        "무로그인"
+      ]
+    },
+    {
+      "id": "kigam-newsletter-survey-2027",
+      "title": "한국지질자원연구원 e-소식지 《지질자원사람》·SNS 만족도 조사",
+      "category": "survey",
+      "due": "2027-01-07",
+      "duration": "약 5분",
+      "target": "누구나 (무로그인)",
+      "reward": "네이버페이 모바일 기프티콘 1만원권 — 30명 추첨",
+      "rewardValue": 10000,
+      "host": "한국지질자원연구원(KIGAM)",
+      "link": "https://form.naver.com/response/FJ79E5yC8NY",
+      "linkLabel": "설문 참여하기",
+      "note": "e-소식지와 유튜브·인스타그램 콘텐츠를 얼마나 봤는지 묻는 25문항 설문이에요. 구독하지 않았어도 참여할 수 있어요. 1월 7일 마감이에요.",
+      "tags": [
+        "설문",
+        "네이버페이 1만원",
+        "30명",
+        "무로그인"
+      ]
+    },
+    {
+      "id": "soudal-multispray-quiz-2027",
+      "title": "수달코리아 멀티 스프레이 출시 기념 퀴즈 이벤트",
+      "category": "survey",
+      "due": "2027-01-08",
+      "duration": "약 1분",
+      "target": "누구나 (무로그인)",
+      "reward": "스타벅스 5만원 3명 · 3만원 5명 · 수달 멀티 스프레이 1개 100명 (총 108명)",
+      "rewardValue": 50000,
+      "host": "수달코리아",
+      "link": "https://form.naver.com/response/APdqZKtiNhC",
+      "linkLabel": "퀴즈 풀기",
+      "note": "신제품 이름을 맞히는 6문항 설문이에요. 정답은 '멀티 스프레이'이고 바로 다음 질문에 그대로 적혀 있어요. 1월 8일 밤 11시 30분 마감이에요.",
+      "tags": [
+        "퀴즈",
+        "스타벅스",
+        "108명",
+        "무로그인"
+      ]
+    },
+    {
+      "id": "g20-incheon-cheer-video-2027",
+      "title": "G20 인천 유치 응원 영상 공모전",
+      "category": "video",
+      "due": "2027-01-15",
+      "duration": "30~60초 숏폼 영상",
+      "target": "국민 누구나",
+      "reward": "수상 6팀 (인천광역시장상 등) + 참가자 300명 추첨 경품 — 문화상품권 5만원 100명 · 커피 2만원 100명 · 편의점 1만원 100명",
+      "rewardValue": 50000,
+      "host": "인천광역시 · 인천테크노파크",
+      "link": "https://www.kocca.kr/kocca/bbs/view/B0158919/1968532.do?cateCode=0&categorys=1&menuNo=204805&subcate=53",
+      "linkLabel": "공고 보기",
+      "note": "G20 인천 유치를 응원하는 30~60초 숏폼을 만들어 신청서와 함께 이메일로 내요. 떨어져도 참가자 300명을 추첨해 5만원 문화상품권 같은 경품을 줘요. 1월 15일 오후 4시 마감이에요.",
+      "tags": [
+        "숏폼",
+        "인천",
+        "경품 300명",
+        "이메일 접수"
+      ]
+    },
+    {
+      "id": "cheotseon-ai-debut-2027",
+      "title": "첫선 — 제1회 AI 창작·메이커 등단전",
+      "category": "video",
+      "due": "2027-01-31",
+      "duration": "출품 폼 약 3분",
+      "target": "만 14세 이상 누구나 (개인·소규모 팀)",
+      "reward": "총 20만원 — 1등 10만원 · 2등 6만원 · 3등 4만원",
+      "rewardValue": 100000,
+      "host": "첫선 운영팀",
+      "link": "https://cheotseon.com/notice",
+      "linkLabel": "공식 공고 보기",
+      "note": "AI로 만든 서비스·도구·창작물·메이커 프로젝트를 소개글로 올리는 등단전이에요. 회원가입 없이 3분이면 되고 이미 공개한 작품도 낼 수 있어요. 1월 31일 마감이에요.",
+      "tags": [
+        "AI",
+        "등단전",
+        "무료",
+        "무로그인"
+      ]
+    },
+    {
+      "id": "mimihome-deco-2027",
+      "title": "2026 미미홈 꾸미기 콘테스트 (미미홈꾸)",
+      "category": "video",
+      "due": "2027-01-31",
+      "duration": "사진 1~5장 또는 2분 이내 영상",
+      "target": "누구나 (연령 제한 없음)",
+      "reward": "총 120만원 — 사진·영상 부문별 1등 30만원 · 2등 20만원 · 3등 10만원",
+      "rewardValue": 300000,
+      "host": "(주)미미월드",
+      "link": "https://docs.google.com/forms/d/e/1FAIpQLSdo3cGyhLEIll63FB7CuXz7NJN1tDwisqHi7lyqtcxa_vgoHg/viewform",
+      "linkLabel": "응모 폼 열기",
+      "note": "미미홈 제품이나 제품 이미지로 꾸민 사진이나 2분 이내 영상을 내요. 배경 연출에 AI를 써도 되고 제품을 따로 사지 않아도 돼요. 1월 31일 마감이에요.",
+      "tags": [
+        "사진",
+        "영상",
+        "AI 가능",
+        "대상 30만원"
       ]
     }
   ]
