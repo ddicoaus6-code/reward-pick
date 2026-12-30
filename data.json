@@ -1,86 +1,8 @@
 {
-  "updated": "2026-12-30",
-  "updatedAt": "2026-12-30T19:35:23+09:00",
+  "updated": "2026-12-31",
+  "updatedAt": "2026-12-31T08:50:00+09:00",
   "source": "공모전·리워드 데일리 서치 (매일 08:30 자동 갱신)",
   "items": [
-    {
-      "id": "ai-praise-case-202612",
-      "title": "모두의 AI 칭찬왕 활용 사례 공모",
-      "category": "copy",
-      "due": "2026-12-30",
-      "duration": "약 10분",
-      "target": "누구나",
-      "reward": "모바일 상품권 3만원 — 150건 선정",
-      "rewardValue": 30000,
-      "host": "과학기술정보통신부 · 정보통신산업진흥원(NIPA)",
-      "link": "https://form.naver.com/response/6Fgizf0uFa7",
-      "linkLabel": "접수 폼 열기",
-      "note": "모두의 AI를 써 보고 좋았던 점을 남기는 사례 공모예요. 150건을 뽑아 3만원 상품권을 주고, 12월 30일 밤 12시까지예요.",
-      "tags": [
-        "AI",
-        "사례공모",
-        "상품권 3만원"
-      ]
-    },
-    {
-      "id": "gov24-feedback-202612",
-      "title": "2026 정부24 개선의견 이벤트",
-      "category": "survey",
-      "due": "2026-12-30",
-      "duration": "약 4분",
-      "target": "정부24 회원 안내 (설문 직링크는 로그인 없이 열림)",
-      "reward": "네이버페이 1만원권 — 400명 추첨",
-      "rewardValue": 10000,
-      "host": "행정안전부 정부24",
-      "link": "https://blog.naver.com/korea_gov/224511579543",
-      "linkLabel": "공지 보기",
-      "note": "정부24 서비스에서 써 본 경험이나 개선 의견을 적는 설문이에요. 구체적으로 써야 유효하고 12월 30일 마감이에요. 공지에는 정부24 회원 로그인이 필요하다고 적혀 있어요.",
-      "tags": [
-        "설문",
-        "네이버페이",
-        "1만원",
-        "400명"
-      ]
-    },
-    {
-      "id": "seoul-council-crossword-202612",
-      "title": "월간 《서울의회》 12월호 웹진 가로세로 낱말 퀴즈",
-      "category": "survey",
-      "due": "2026-12-30",
-      "duration": "약 8분",
-      "target": "누구나 (로그인 없음)",
-      "reward": "투썸플레이스 떠먹는 아박 + 아메리카노 — 10명 추첨",
-      "rewardValue": null,
-      "host": "서울특별시의회",
-      "link": "https://webzine.smc.seoul.kr/2026/12/event.html",
-      "linkLabel": "퀴즈 페이지 열기",
-      "note": "웹진의 가로 3칸·세로 3칸 낱말을 채워 넣는 퀴즈예요. 힌트보기를 누르면 답이 나오는 기사가 열려요. 12월 30일 마감이에요. 정답 가로 시민·상생협력·책임의정 / 세로 알파쉽·기초의원·도시경쟁력.",
-      "tags": [
-        "낱말퀴즈",
-        "투썸",
-        "10명",
-        "무로그인"
-      ]
-    },
-    {
-      "id": "sosa-library-name-202612",
-      "title": "(가칭)소사도서관 명칭 공모",
-      "category": "copy",
-      "due": "2026-12-30",
-      "duration": "5분",
-      "target": "관심 있는 국민 누구나 (지역 무관, 1인 1건)",
-      "reward": "최종 후보 제안자 4명에게 기념품 (현금 상금 없음)",
-      "rewardValue": null,
-      "host": "부천시",
-      "link": "https://www.bucheon.go.kr/site/program/gosi/view?ancmt_mgt_no=108811&menuid=148002003001",
-      "linkLabel": "공고 보기",
-      "note": "'도서관' 앞에 붙는 네 글자 이내 이름과 그 뜻을 200자 이내로 적어요. 소사본동에 들어설 도서관과 수영장 복합시설 이름이에요.",
-      "tags": [
-        "네이밍",
-        "도서관",
-        "기념품"
-      ]
-    },
     {
       "id": "ace-etf-quiz-202612",
       "title": "ACE 미국AI TOP6 Plus 초성 퀴즈 이벤트",
@@ -1755,26 +1677,6 @@
       ]
     },
     {
-      "id": "kocca-sns-survey-202612",
-      "title": "2026년 한국콘텐츠진흥원 SNS 이용 만족도 및 정책사업 체감도 조사",
-      "category": "survey",
-      "due": "2026-12-30",
-      "duration": "약 5분",
-      "target": "누구나 (무로그인)",
-      "reward": "네이버페이 포인트 1만원권 — 250명 추첨",
-      "rewardValue": 10000,
-      "host": "한국콘텐츠진흥원(KOCCA)",
-      "link": "https://form.naver.com/response/9y1ZKj5HJeS",
-      "linkLabel": "설문 참여하기",
-      "note": "팔로우 중인 채널이 없어도 없음을 고르고 답할 수 있어요. 250명을 뽑아 네이버페이 1만원권을 주고, 12월 30일 밤 11시 59분 마감이에요.",
-      "tags": [
-        "설문",
-        "네이버페이",
-        "250명",
-        "무로그인"
-      ]
-    },
-    {
       "id": "kocca-game-trend-survey-202612",
       "title": "글로벌 게임산업 트렌드 Vol.79 만족도 조사",
       "category": "survey",
@@ -1831,26 +1733,6 @@
         "설문",
         "커피쿠폰",
         "50명",
-        "무로그인"
-      ]
-    },
-    {
-      "id": "ansan-talktalk-event-202612",
-      "title": "2026년 12월 안산톡톡 독자참여 이벤트 — 2027년 새해 안산시에 바라는 점",
-      "category": "survey",
-      "due": "2026-12-30",
-      "duration": "약 2분",
-      "target": "관내·관외 누구나 (무로그인)",
-      "reward": "모바일 상품권 1만원 상당 — 100명 추첨",
-      "rewardValue": 10000,
-      "host": "안산시 (시정소식지 안산톡톡)",
-      "link": "https://form.naver.com/response/H451O4QEx3V",
-      "linkLabel": "참여 폼 열기",
-      "note": "2027년 새해 안산시에 바라는 점을 한 줄 적으면 돼요. 거주지에 관외 선택지가 있어 다른 지역에서도 참여할 수 있고, 100명을 뽑아요. 12월 30일 마감이에요.",
-      "tags": [
-        "설문",
-        "상품권 1만원",
-        "100명",
         "무로그인"
       ]
     },
@@ -2011,26 +1893,6 @@
         "상품권 1만원",
         "30명",
         "국민생각함"
-      ]
-    },
-    {
-      "id": "cohesion-webzine-quiz-202612",
-      "title": "국민통합위원회 웹진 '마음을 잇다' 12월호 퀴즈 이벤트",
-      "category": "survey",
-      "due": "2026-12-30",
-      "duration": "약 1분",
-      "target": "누구나 (무로그인)",
-      "reward": "네이버포인트 1만원 교환권 50명 + 편의점 모바일 5천원 상품권 100명 — 150명 추첨",
-      "rewardValue": 10000,
-      "host": "국민통합위원회",
-      "link": "https://docs.google.com/forms/d/e/1FAIpQLSfEg4RdhZgzM_33MEqchv_gh-kfqlKKx2iOf6nU-JudKYZkpA/viewform",
-      "linkLabel": "퀴즈 폼 열기",
-      "note": "웹진 《마음을 잇다》 12월호를 읽고 10㎞ 마라톤 행사 이름을 고르는 객관식 1문항이에요. 정답은 ④ 대한민국 국민통합 런이고, 150명을 뽑아요. 12월 30일 마감이에요.",
-      "tags": [
-        "퀴즈",
-        "네이버포인트",
-        "150명",
-        "무로그인"
       ]
     },
     {
@@ -2252,26 +2114,6 @@
       ]
     },
     {
-      "id": "dobogo-ai-series-awards-2027",
-      "title": "도보고 AI 시리즈 어워즈 2027 (Dobogo AI Series Awards 2027)",
-      "category": "video",
-      "due": "2026-12-30",
-      "duration": "AI 웹드라마 1화 이상 (회차 4분↑)",
-      "target": "만 19세 이상 개인·팀·제작사 (거주 국가 제한 없음)",
-      "reward": "총상금 3만 달러 — 대상 1만 5천 달러 · 최우수상 6,000달러 · 우수상 3,000달러 · 특별상 2,000달러×3팀",
-      "rewardValue": null,
-      "host": "Dobogo (Fana AI)",
-      "link": "https://studio.dobogo.app/awards/ko/",
-      "linkLabel": "어워즈 페이지 열기",
-      "note": "AI로 만든 시리즈를 공모해요. 이미 만든 작품도 낼 수 있고 가로 16:9·회차 4분 이상이어야 해요. 참가비는 무료이고 12월 30일 마감이에요.",
-      "tags": [
-        "AI영상",
-        "웹드라마",
-        "달러",
-        "12.30"
-      ]
-    },
-    {
       "id": "haksan-webtoon-contest-4",
       "title": "학산문화사 제4회 장르불문 웹툰 공모전",
       "category": "video",
@@ -2485,26 +2327,6 @@
         "배달상품권",
         "22명",
         "네이버폼"
-      ]
-    },
-    {
-      "id": "xi-magazine-yearend-letter-2026",
-      "title": "자이 매거진 BEYOND A. 2026 연말 우체통 이벤트",
-      "category": "copy",
-      "due": "2026-12-30",
-      "duration": "약 3분 · 짧은 편지 한 줄",
-      "target": "누구나 (무로그인 · 뉴스레터 수신 동의)",
-      "reward": "파르나스 웨이루 셰프 시그니처 2인 식사권 2명 · 아웃백 5만원권 20명 · 투썸 스초생 30명 — 52명 추첨",
-      "rewardValue": 50000,
-      "host": "GS건설 자이 매거진 BEYOND A.",
-      "link": "https://beyondapartment.kr/events/xi-298-2",
-      "linkLabel": "편지 남기기",
-      "note": "연말 우체통에 고마운 사람에게 짧은 편지를 남기면 돼요. 자이매거진 뉴스레터 수신 동의가 필수예요. 12월 30일 23:59 마감이에요.",
-      "tags": [
-        "사연",
-        "아웃백",
-        "52명",
-        "무로그인"
       ]
     },
     {
@@ -2726,6 +2548,128 @@
         "메가커피",
         "100명",
         "무로그인"
+      ]
+    },
+    {
+      "id": "gangwon-gambling-drama-quiz-2027",
+      "title": "강원특별자치도교육청·강원경찰청 청소년 도박 예방 웹드라마 시청자 퀴즈",
+      "category": "survey",
+      "due": "2027-01-03",
+      "duration": "약 5분",
+      "target": "누구나 (무로그인)",
+      "reward": "네이버페이 1만원권 — 100명 추첨",
+      "rewardValue": 10000,
+      "host": "강원특별자치도교육청 · 강원경찰청",
+      "link": "https://docs.google.com/forms/d/e/1FAIpQLSdhf4ROobEDr8sOL6XPoiycMbUzkPrBm5qR-v3DNCbay_g-oQ/viewform",
+      "linkLabel": "퀴즈 풀기",
+      "note": "학끼오TV 웹드라마 1~4화를 본 뒤 다섯 문제를 맞히는 퀴즈예요. 강원 지역 밖에서도 참여할 수 있고 SNS 팔로우나 댓글 조건은 없어요. 1월 3일 밤 11시 59분 마감이에요.",
+      "tags": [
+        "퀴즈",
+        "네이버페이 1만원",
+        "100명",
+        "무로그인"
+      ]
+    },
+    {
+      "id": "epost-logistics-budget-survey-2027",
+      "title": "우체국물류지원단 예산 운용 적정성 설문조사",
+      "category": "survey",
+      "due": "2027-01-08",
+      "duration": "약 5분",
+      "target": "누구나 (무로그인)",
+      "reward": "모바일 상품권 1만원권 — 30명 추첨",
+      "rewardValue": 10000,
+      "host": "우체국물류지원단",
+      "link": "https://form.naver.com/response/JYEFNB3PWv4",
+      "linkLabel": "설문 폼 열기",
+      "note": "인건비와 복리후생비, 기타경비가 적정한지 1~5점으로 답하는 7쪽 설문이에요. 성별과 연령대를 고르고 휴대전화번호만 남기면 돼요. 1월 8일 밤 11시 30분 마감이에요.",
+      "tags": [
+        "설문",
+        "네이버폼",
+        "1만원",
+        "30명",
+        "무로그인"
+      ]
+    },
+    {
+      "id": "kvic-january-survey-2027",
+      "title": "한국벤처투자(KVIC) 1월 기관 만족도 조사",
+      "category": "survey",
+      "due": "2027-01-10",
+      "duration": "약 4분",
+      "target": "누구나 (무로그인)",
+      "reward": "네이버페이 포인트 3,000원 — 30명 추첨",
+      "rewardValue": 3000,
+      "host": "한국벤처투자(KVIC)",
+      "link": "https://docs.google.com/forms/d/e/1FAIpQLSfSFEMSjEMBnuR_Hh13ei9LgDtAY_aKMQ7zGBBTf1_DmdwSpw/viewform",
+      "linkLabel": "설문 폼 열기",
+      "note": "한국벤처투자 기관 인지도와 만족도를 묻는 10문항 설문이에요. SNS 칸은 필수지만 팔로우하지 않았다면 없음이라고 적으면 돼요. 1월 10일 마감이고 1월 12일 발표예요.",
+      "tags": [
+        "설문",
+        "네이버페이 3천원",
+        "30명",
+        "구글폼"
+      ]
+    },
+    {
+      "id": "we-hotel-jeju-survey-2027",
+      "title": "WE호텔제주 고객 설문 이벤트",
+      "category": "survey",
+      "due": "2027-01-17",
+      "duration": "약 2분",
+      "target": "누구나 (무로그인)",
+      "reward": "슈페리어룸 1박 숙박권 1명 · 오아 드라이기 2명 · 올리브영 1만원권 2명",
+      "rewardValue": null,
+      "host": "WE호텔제주",
+      "link": "https://docs.google.com/forms/d/e/1FAIpQLSf7OqazIEAaMcdq3lmENJTaMrQzD5VXYFn9-ODLwU7ETO-mkQ/viewform",
+      "linkLabel": "설문 폼 열기",
+      "note": "더 나은 WE호텔제주를 위한 의견을 묻는 1~2분 설문이에요. 1등은 슈페리어룸 1박 숙박권이고 드라이기와 올리브영 상품권도 줘요. 1월 17일 마감이고 1월 19일 개별 안내로 발표해요.",
+      "tags": [
+        "설문",
+        "숙박권",
+        "5명",
+        "구글폼"
+      ]
+    },
+    {
+      "id": "lhs-association-year-end-survey-2027",
+      "title": "2026 생활건강체육진흥회 연말 설문조사",
+      "category": "survey",
+      "due": "2027-01-20",
+      "duration": "약 3분",
+      "target": "누구나 (무로그인 · 프로그램 경험 없어도 가능)",
+      "reward": "모바일 상품권 2만원권 10명 · 5천원권 90명 (100명)",
+      "rewardValue": 20000,
+      "host": "생활건강체육진흥회",
+      "link": "https://www.araform.kr/form/service/MQO4X3",
+      "linkLabel": "설문 폼 열기",
+      "note": "첫 화면에서 이벤트 응모를 고르고 답하는 연말 설문이에요. 프로그램에 참여한 적이 없어도 괜찮고, 상품권 2만원권 10명과 5천원권 90명을 뽑아요. 1월 20일 마감이에요.",
+      "tags": [
+        "설문",
+        "아라폼",
+        "2만원",
+        "100명",
+        "무로그인"
+      ]
+    },
+    {
+      "id": "tomato-dle-cover-letter-2027",
+      "title": "[토마토들] 자소서 꾸미기 공모전",
+      "category": "copy",
+      "due": "2027-01-24",
+      "duration": "약 30분",
+      "target": "대한민국 국민 누구나 (1인 여러 작품 가능)",
+      "reward": "총 20만원 — 대체불가상 10만원 · 개성특채상 2명 각 3만원 + 토마토들 입사키트",
+      "rewardValue": 100000,
+      "host": "토마토들",
+      "link": "https://forms.gle/xsqkQ14VAQJfZsaD8",
+      "linkLabel": "접수 폼 열기",
+      "note": "자기소개서를 스티커나 손그림, AI 이미지로 자유롭게 꾸며 한 장짜리 이미지로 내는 공모예요. 가상 인물의 자소서도 되고 인스타그램에 자랑하면 입사키트를 따로 줘요. 1월 24일 밤 11시 59분 마감이고 2월 5일 발표예요.",
+      "tags": [
+        "자소서",
+        "AI이미지",
+        "10만원",
+        "누구나"
       ]
     }
   ]
